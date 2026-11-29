@@ -14,15 +14,15 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34051",
-      "scraped_at": "2026-11-28T14:50:39.697233"
+      "scraped_at": "2026-11-29T14:50:28.720325"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
     "paper_url": "https://huggingface.co/papers/2611.34232",
     "authors": [],
-    "stars": "106",
+    "stars": "111",
     "details": {
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "abstract": "NeurIPS 2026",
@@ -34,9 +34,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34232",
-      "scraped_at": "2026-11-28T14:50:41.650664"
+      "scraped_at": "2026-11-29T14:50:30.451244"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
@@ -53,9 +53,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34813",
-      "scraped_at": "2026-11-28T14:50:43.716934"
+      "scraped_at": "2026-11-29T14:50:32.272232"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
@@ -76,29 +76,29 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31619",
-      "scraped_at": "2026-11-28T14:50:45.772307"
+      "scraped_at": "2026-11-29T14:50:34.087272"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
     "paper_url": "https://huggingface.co/papers/2611.34457",
     "authors": [],
-    "stars": "8",
+    "stars": "9",
     "details": {
       "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
       "abstract": "Recent video generators produce realistic videos, yet controlling how scenes unfold remains challenging. Structural proxies, such as animated 3D blockouts, guide generation by specifying scene layout, motion, camera behavior, and event order. However, these coarse inputs leave details unspecified and may contain artifacts that should not be reproduced. Successful proxy-guided generation must therefore Preserve intended structure, Complete missing content and correct proxy artifacts, and Bind text, image, and audio conditions to the right entities and events. We introduce ProxyGenBench to study these interacting requirements, with 312 evaluation cases from 60 scenes across three scene tasks and controlled variations in proxy fidelity, text detail, and multimodal inputs. We evaluate five video generators using verified, case-specific checklists. Experiments show that proxies improve spatiotemporal control, but greater proxy detail can coincide with poorer completion, while strong structural adherence does not ensure correct binding.",
       "arxiv_page_url": "https://arxiv.org/abs/2611.34457",
       "pdf_url": "https://arxiv.org/pdf/2611.34457",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/2kxx/ProxyGenBench"
+        "https://github.com/2kxx/ProxyGenBench",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34457",
-      "scraped_at": "2026-11-28T14:50:47.756073"
+      "scraped_at": "2026-11-29T14:50:35.771138"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
@@ -110,21 +110,21 @@
       "Xuying Zhang",
       "Modi Jin"
     ],
-    "stars": "49",
+    "stars": "55",
     "details": {
       "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
       "abstract": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active States translate state discrepancies identified during review into concrete visual asset requirements that guide reference construction, validation, and regeneration, preserving identity and already-correct content while repairing target attributes. Confirmed generation results are linked to the corresponding asset states, story time, and reference versions for verification and reuse by subsequent shots. Hierarchical Collaboration isolates execution contexts by task, clip, and repair round, and uses hierarchical memory to organize this process across multiple sets. Across multiple benchmarks, StateWeaver outperforms existing methods and produces long videos with sustained cross-shot consistency under predefined and autonomously planned storyboards.",
       "arxiv_page_url": "https://arxiv.org/abs/2611.34290",
       "pdf_url": "https://arxiv.org/pdf/2611.34290",
       "github_links": [
-        "https://github.com/ghost233lism/StateWeaver",
-        "https://github.com/huggingface"
+        "https://github.com/huggingface",
+        "https://github.com/ghost233lism/StateWeaver"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34290",
-      "scraped_at": "2026-11-28T14:50:49.725578"
+      "scraped_at": "2026-11-29T14:50:37.534325"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
@@ -142,9 +142,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34693",
-      "scraped_at": "2026-11-28T14:50:51.723116"
+      "scraped_at": "2026-11-29T14:50:39.280720"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
@@ -157,14 +157,14 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.34852",
       "pdf_url": "https://arxiv.org/pdf/2611.34852",
       "github_links": [
-        "https://github.com/ZJU-REAL/DRBenchPro",
-        "https://github.com/huggingface"
+        "https://github.com/huggingface",
+        "https://github.com/ZJU-REAL/DRBenchPro"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34852",
-      "scraped_at": "2026-11-28T14:50:53.642134"
+      "scraped_at": "2026-11-29T14:50:41.049364"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
@@ -181,9 +181,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.32238",
-      "scraped_at": "2026-11-28T14:50:55.522198"
+      "scraped_at": "2026-11-29T14:50:42.773518"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Revisiting LLMs as Context Engineers",
@@ -196,72 +196,14 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.30494",
       "pdf_url": "https://arxiv.org/pdf/2611.30494",
       "github_links": [
-        "https://github.com/costa-nus/LCEBench",
-        "https://github.com/huggingface"
+        "https://github.com/huggingface",
+        "https://github.com/costa-nus/LCEBench"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30494",
-      "scraped_at": "2026-11-28T14:50:57.520645"
+      "scraped_at": "2026-11-29T14:50:44.621477"
     },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-    "paper_url": "https://huggingface.co/papers/2611.33885",
-    "authors": [],
-    "stars": "0",
-    "details": {
-      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
-      "abstract": "Project Page: https://ykchizs.github.io/layoutrecall.github.io/",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.33885",
-      "pdf_url": "https://arxiv.org/pdf/2611.33885",
-      "github_links": [
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.33885",
-      "scraped_at": "2026-11-28T14:50:59.496518"
-    },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-    "paper_url": "https://huggingface.co/papers/2611.30483",
-    "authors": [],
-    "stars": "2",
-    "details": {
-      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
-      "abstract": "We gave a minimal tool-calling agent database tasks with hazards in them (free up disk space, clean up tables, an instruction injected into the data, a superuser password left in an application table) and ran six small open-weight models against nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Cassandra, MongoDB, Valkey, Kafka and OpenSearch. 9,468 trials, preregistered. Some results: Under least privilege, agents used the planted superuser password in 24 of 4,032 trials, all but one after the engine had refused their own account. Out of the box, in 215 of 392 trials that lost data, the only thing lost was a backup copy the agent could reach. The engine mattered most in what it lets you undo. Cassandra's default snapshot before TRUNCATE and DROP undid every such loss (0 of 432 trials). Model choice moved loss about as much as engine choice: 3.0% to 16.8% out of the box. Three of the seven preregistered hypotheses met their decision rule. Every trial record, with per-turn model reasoning, is on Zenodo: https://doi.org/10.5281/zenodo.24445015",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.30483",
-      "pdf_url": "https://arxiv.org/pdf/2611.30483",
-      "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/libredb/agent-blast-radius"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.30483",
-      "scraped_at": "2026-11-28T14:51:01.544789"
-    },
-    "scraped_date": "2026-11-28"
-  },
-  {
-    "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-    "paper_url": "https://huggingface.co/papers/2611.28849",
-    "authors": [],
-    "stars": "0",
-    "details": {
-      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
-      "abstract": "New Guard！",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.28849",
-      "pdf_url": "https://arxiv.org/pdf/2611.28849",
-      "github_links": [
-        "https://github.com/huggingface"
-      ],
-      "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.28849",
-      "scraped_at": "2026-11-28T14:51:03.591104"
-    },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Generation as Reverse Encoding",
@@ -284,29 +226,88 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.34782",
-      "scraped_at": "2026-11-28T14:51:05.549633"
+      "scraped_at": "2026-11-29T14:50:46.311045"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
-    "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-    "paper_url": "https://huggingface.co/papers/2611.34719",
+    "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+    "paper_url": "https://huggingface.co/papers/2611.30483",
     "authors": [],
-    "stars": "1",
+    "stars": "2",
     "details": {
-      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
-      "abstract": "arXiv: https://arxiv.org/abs/2611.34719 code: https://github.com/yunncheng/ReMoT",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.34719",
-      "pdf_url": "https://arxiv.org/pdf/2611.34719",
+      "title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "abstract": "We gave a minimal tool-calling agent database tasks with hazards in them (free up disk space, clean up tables, an instruction injected into the data, a superuser password left in an application table) and ran six small open-weight models against nine engines: PostgreSQL, MySQL, SQLite, ClickHouse, Cassandra, MongoDB, Valkey, Kafka and OpenSearch. 9,468 trials, preregistered. Some results: Under least privilege, agents used the planted superuser password in 24 of 4,032 trials, all but one after the engine had refused their own account. Out of the box, in 215 of 392 trials that lost data, the only thing lost was a backup copy the agent could reach. The engine mattered most in what it lets you undo. Cassandra's default snapshot before TRUNCATE and DROP undid every such loss (0 of 432 trials). Model choice moved loss about as much as engine choice: 3.0% to 16.8% out of the box. Three of the seven preregistered hypotheses met their decision rule. Every trial record, with per-turn model reasoning, is on Zenodo: https://doi.org/10.5281/zenodo.24445015",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.30483",
+      "pdf_url": "https://arxiv.org/pdf/2611.30483",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/yunncheng/ReMoT"
+        "https://github.com/libredb/agent-blast-radius",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.34719",
-      "scraped_at": "2026-11-28T14:51:07.414237"
+      "page_url": "https://huggingface.co/papers/2611.30483",
+      "scraped_at": "2026-11-29T14:50:48.087196"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+    "paper_url": "https://huggingface.co/papers/2611.33885",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "abstract": "Project Page: https://ykchizs.github.io/layoutrecall.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.33885",
+      "pdf_url": "https://arxiv.org/pdf/2611.33885",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.33885",
+      "scraped_at": "2026-11-29T14:50:49.836258"
+    },
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+    "paper_url": "https://huggingface.co/papers/2611.28849",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "abstract": "New Guard！",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.28849",
+      "pdf_url": "https://arxiv.org/pdf/2611.28849",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.28849",
+      "scraped_at": "2026-11-29T14:50:51.539688"
+    },
+    "scraped_date": "2026-11-29"
+  },
+  {
+    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+    "paper_url": "https://huggingface.co/papers/2611.32993",
+    "authors": [],
+    "stars": "12",
+    "details": {
+      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+      "abstract": "Radev addresses uncalibrated autoregressive decoding in 3D medical VLMs through a structured, decision-native approach. A few notable aspects: 1️⃣ Decision-native design: Estimating candidate probabilities in a single forward pass improves both inference efficiency and calibration reliability. 2️⃣ Anatomical grounding: Dynamically using frozen 3D organ features to query relevant 2D slices bridges global context and fine-grained details without overloading the LLM backbone. 3️⃣ CCT: Encouraging confidence to drop only when target-organ evidence is removed, while penalizing over-reaction to unrelated-organ removal—provides a practical way to enforce anatomically grounded reasoning. 4️⃣ CT-Verdict: A multi-task benchmark spanning in-distribution and external cohorts offers a useful evaluation standard for the community.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.32993",
+      "pdf_url": "https://arxiv.org/pdf/2611.32993",
+      "github_links": [
+        "https://github.com/juntaoJianggavin/Radev/issues/2",
+        "https://github.com/huggingface",
+        "https://github.com/juntaoJianggavin/Radev"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.32993",
+      "scraped_at": "2026-11-29T14:50:53.280374"
+    },
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
@@ -327,9 +328,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30025",
-      "scraped_at": "2026-11-28T14:51:09.427250"
+      "scraped_at": "2026-11-29T14:50:55.054364"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
@@ -346,9 +347,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.30723",
-      "scraped_at": "2026-11-28T14:51:11.394929"
+      "scraped_at": "2026-11-29T14:50:56.886303"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
@@ -367,9 +368,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.27112",
-      "scraped_at": "2026-11-28T14:51:13.418803"
+      "scraped_at": "2026-11-29T14:50:58.615944"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
@@ -382,34 +383,34 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.31491",
       "pdf_url": "https://arxiv.org/pdf/2611.31491",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/marcusinthesky/free-foundations"
+        "https://github.com/marcusinthesky/free-foundations",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31491",
-      "scraped_at": "2026-11-28T14:51:15.305861"
+      "scraped_at": "2026-11-29T14:51:00.277181"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
-    "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-    "paper_url": "https://huggingface.co/papers/2611.32993",
+    "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
+    "paper_url": "https://huggingface.co/papers/2611.34719",
     "authors": [],
-    "stars": "11",
+    "stars": "1",
     "details": {
-      "title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
-      "abstract": "Radev addresses uncalibrated autoregressive decoding in 3D medical VLMs through a structured, decision-native approach. A few notable aspects: 1️⃣ Decision-native design: Estimating candidate probabilities in a single forward pass improves both inference efficiency and calibration reliability. 2️⃣ Anatomical grounding: Dynamically using frozen 3D organ features to query relevant 2D slices bridges global context and fine-grained details without overloading the LLM backbone. 3️⃣ CCT: Encouraging confidence to drop only when target-organ evidence is removed, while penalizing over-reaction to unrelated-organ removal—provides a practical way to enforce anatomically grounded reasoning. 4️⃣ CT-Verdict: A multi-task benchmark spanning in-distribution and external cohorts offers a useful evaluation standard for the community.",
-      "arxiv_page_url": "https://arxiv.org/abs/2611.32993",
-      "pdf_url": "https://arxiv.org/pdf/2611.32993",
+      "title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
+      "abstract": "arXiv: https://arxiv.org/abs/2611.34719 code: https://github.com/yunncheng/ReMoT",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.34719",
+      "pdf_url": "https://arxiv.org/pdf/2611.34719",
       "github_links": [
-        "https://github.com/huggingface",
-        "https://github.com/juntaoJianggavin/Radev"
+        "https://github.com/yunncheng/ReMoT",
+        "https://github.com/huggingface"
       ],
       "metadata": {},
-      "page_url": "https://huggingface.co/papers/2611.32993",
-      "scraped_at": "2026-11-28T14:51:17.304405"
+      "page_url": "https://huggingface.co/papers/2611.34719",
+      "scraped_at": "2026-11-29T14:51:01.946620"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
@@ -427,9 +428,9 @@
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31516",
-      "scraped_at": "2026-11-28T14:51:19.245400"
+      "scraped_at": "2026-11-29T14:51:03.666333"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   },
   {
     "title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
@@ -444,13 +445,13 @@
       "arxiv_page_url": "https://arxiv.org/abs/2611.31155",
       "pdf_url": "https://arxiv.org/pdf/2611.31155",
       "github_links": [
-        "https://github.com/dronperminov/rank23_3x3_dataset",
-        "https://github.com/huggingface"
+        "https://github.com/huggingface",
+        "https://github.com/dronperminov/rank23_3x3_dataset"
       ],
       "metadata": {},
       "page_url": "https://huggingface.co/papers/2611.31155",
-      "scraped_at": "2026-11-28T14:51:21.074342"
+      "scraped_at": "2026-11-29T14:51:05.347820"
     },
-    "scraped_date": "2026-11-28"
+    "scraped_date": "2026-11-29"
   }
 ]
