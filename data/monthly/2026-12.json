@@ -1921,5 +1921,583 @@
       "scraped_at": "2026-12-02T00:52:24.951418"
     },
     "scraped_date": "2026-12-02"
+  },
+  {
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "paper_url": "https://huggingface.co/papers/2612.03216",
+    "authors": [],
+    "stars": "7",
+    "details": {
+      "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+      "abstract": "Cheers for Beers!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03216",
+      "pdf_url": "https://arxiv.org/pdf/2612.03216",
+      "github_links": [
+        "https://github.com/ernie-research/Beers",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03216",
+      "scraped_at": "2026-12-03T05:59:22.047995"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "paper_url": "https://huggingface.co/papers/2612.01413",
+    "authors": [],
+    "stars": "1.56k",
+    "details": {
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "abstract": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, it remains unclear whether current systems can build a complete, complex game, because the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables more fine-grained evaluation of model capabilities across the full game-production process.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.01413",
+      "pdf_url": "https://arxiv.org/pdf/2612.01413",
+      "github_links": [
+        "https://github.com/OpenDCAI/GameFactory-3A",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.01413",
+      "scraped_at": "2026-12-03T05:59:23.923542"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "paper_url": "https://huggingface.co/papers/2612.04169",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+      "abstract": "We present DriveBlox, a driving video diffusion model conditioned on a code-defined blocks world, a controllable abstraction of the world defined in code that a closed-loop coding agent builds from a single image or video. This representation densely specifies both instance motion and the ego trajectory, and enables instance-level KV caching: each instance's tokens are cached from its most complete observations and re-embedded where its block projects when it reappears, attending to far fewer tokens than frame-level caching. DriveBlox achieves the most accurate instance placement and ego-motion control among driving generators with competitive visual quality, faithfully places vehicles performing unseen maneuvers such as spin-outs, and substantially improves the identity consistency of returning vehicles.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04169",
+      "pdf_url": "https://arxiv.org/pdf/2612.04169",
+      "github_links": [
+        "https://github.com/minseop-kwak/DriveBlox",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04169",
+      "scraped_at": "2026-12-03T05:59:25.855161"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "paper_url": "https://huggingface.co/papers/2612.03900",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+      "abstract": "If you want native autoregressive/causal video RL, work on few-step RL. ⚡ Direct few-step RL avoids costly rollouts & distillation erosion: Multi-step diffusion RL spends 16–50 denoising steps per rollout, and distilling afterward erodes hard-earned rewards ( −9.1% ImageReward ). Optimizing the deployed 4-step generator directly slashes rollout cost and locks in +156% ImageReward with zero post-RL distillation loss. 🧩 Velocity-field RL breaks on distilled few-step jumps: Objectives like Flow-GRPO and DiffusionNFT assume an instantaneous ODE velocity field, which mismatches direct few-step jumps and destabilizes training unless restricted to velocity-preserving distillations (e.g., MeanFlow), locking out DMD, rCM, and other paradigms. 🎯 One clean objective with zero external crutches: Existing few-step RL methods rely on fixed pretrained teachers , reward gradients , or explicit policy likelihoods . DiffusionPOND eliminates all three via a single teacher-free positive–negative distribution-matching update directly over black-box reward-ranked rollouts.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03900",
+      "pdf_url": "https://arxiv.org/pdf/2612.03900",
+      "github_links": [
+        "https://github.com/Tencent-TEXCH/DiffusionPOND",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03900",
+      "scraped_at": "2026-12-03T05:59:27.737689"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "paper_url": "https://huggingface.co/papers/2611.36706",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "abstract": "MemRSI: a memory agent that finds its own bottleneck and rewrites its own harness, with no stronger model proposing the changes. A memory agent's harness covers how memory is stored and read, what feedback is measured, and how the policy is updated. It is usually designed once and kept fixed, which can hold the policy back as it improves. In MemRSI, once training saturates, the current manager proposes a revision to any part of its harness, and the revision is kept only if further learning improves memory utility. Results: +8.6 judge points on average over the strongest controlled baseline on three multimodal long-term memory benchmarks A policy trained only on Mem-Gallery improves on all 7 unseen settings, by up to 11.3 points Gains hold for 4B, 9B, and 27B managers and extend to GPT and Claude answer agents Although every part of the harness was open to revision, the revisions retained in our experiments were all on the learning side. 🌐 Project page: https://litong-liu.github.io/MemRSI/ 📄 Paper: https://arxiv.org/abs/2611.36706 Code coming soon. Feedback welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.36706",
+      "pdf_url": "https://arxiv.org/pdf/2611.36706",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.36706",
+      "scraped_at": "2026-12-03T05:59:29.614514"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "paper_url": "https://huggingface.co/papers/2612.04359",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+      "abstract": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduce an auxiliary depth branch predicting depth from shared features. We incorporate goal-relative supervision to encourage movement toward the destination, and develop a geometry-guided residual consistency loss to promote coherent visual predictions across viewpoints. We construct a CARLA traversal dataset with aligned RGB, depth, and camera poses, and evaluate video-action coherence by comparing predicted trajectories with motion recovered from generated videos. Experiments on synthetic and unseen real-world benchmarks demonstrate superior performance across most metrics.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04359",
+      "pdf_url": "https://arxiv.org/pdf/2612.04359",
+      "github_links": [
+        "https://github.com/cvlab-kaist/WAMderer",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04359",
+      "scraped_at": "2026-12-03T05:59:31.499503"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.02557",
+    "authors": [],
+    "stars": "16",
+    "details": {
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "abstract": "Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning MolinX Team 🌐 Homepage | 📄 Paper | 🤗 Hugging Face Introduction Neso is a family of 4B and 27B robot-use agents for closed-loop manipulation. From task instructions, RGB observations, and robot state, the models directly issue end-effector commands and use feedback to guide their next move. Efficient RL without expert demonstrations. Neso-27B learns robot control in simulation with approximately 1,000 H100-equivalent GPU-hours of post-training, reaching 70.6% on LIBERO-Spatial. Zero-shot transfer. Training on a single-arm Franka transfers to a dual-arm ARX X5 in RoboDojo and physical OpenArm tasks without further training. Compact policy from reused experience. Distilling 18K successful rollouts and continuing with RL yields Neso-4B, reaching 71.6% on LIBERO-Spatial with lower inference token usage. Neso-RL Neso-27B learns through three RL stages; its successful rollouts then train Neso-4B through distillation and continued RL. Progress supervision. Verifiable physical progress provides learning signals from partially completed tasks. Tree-structured curriculum. Grasping and placement subtasks unlock full tasks as prerequisite skills improve. Staged annealing. Later training disables context compaction, stops stalled rollouts early, and shifts from turn-level to trajectory-level supervision. Training runs on 32 NVIDIA H20 GPUs ; H100-equivalent GPU-hours are calculated using theoretical peak TFLOPS at the same precision. Models Model Base model Post-training Neso-4B Qwen3.5-4B Supervised distillation on approximately 18K successful 27B rollouts, then on-policy RL Neso-27B (This Checkpoint) Qwen3.8-27B On-policy RL in simulation Neso-18K contains successful multi-turn trajectories with visual observations, reasoning traces, tool calls, and execution feedback, curated from Neso-27B's RL rollouts. See the dataset on Hugging Face . Results All robot post-training uses LIBERO-Spatial tasks. Success rates are reported below; bold marks the best result within each table. Robustness and task generalization Model Spatial Spatial-Plus Spatial-PRO PRO drop ↓ Enhance L3 π₀.₅ 98.2% 89.4% 68.0% 30.2 pp 4.0% Fast-WAM 96.6% 71.3% 46.7% 49.9 pp 0.0% Neso-4B 71.6% 63.6% 59.2% 12.4 pp 20.0% Neso-27B 70.6% 67.8% 68.2% 2.4 pp 36.0% PRO drop is relative to original Spatial performance, in percentage points (pp). Enhance L3 tests goals requiring scene-grounded reasoning across 25 episodes. Full Neso benchmark results Benchmark Neso-4B Neso-27B LIBERO-Spatial 71.6% 70.6% LIBERO-Plus (Spatial) 63.6% 67.8% LIBERO-PRO (Spatial) 59.2% 68.2% LIBERO-Goal 26.6% 30.4% LIBERO-Plus (Goal) 23.0% 26.5% LIBERO-PRO (Goal) 20.8% 24.4% LIBERO-Enhance Level 1 60.0% 64.0% LIBERO-Enhance Level 2 68.0% 64.0% LIBERO-Enhance Level 3 20.0% 36.0% RoboDojo General Pick-up (zero-shot) 8.7% 60.0% RoboDojo three-task average (zero-shot) 2.9% 25.1% Goal introduces unseen objectives. Enhance tests new objects/goals (L1), scene layouts (L2), and scene-grounded reasoning (L3), with 25 episodes per level. RoboDojo transfers from MuJoCo/Franka to Isaac Sim/dual-arm ARX X5; its average covers Solve Equation, General Pick-up, and Stack Bowls. Training efficiency Training rollout success (left) and cumulative trajectories (right) versus H100-equivalent GPU-hours. Effective trajectories provide a nonzero training signal; these training curves are distinct from benchmark evaluation success rates. Zero-shot real-robot transfer Neso-27B uses visual feedback to verify its grasp and place an orange in the bowl containing matching objects on OpenArm. OpenArm task Qwen3.8-27B Neso-27B Bowl stacking 0/5 5/10 Object lifting 0/5 2/10 Category matching 0/5 3/10 Container selection 0/5 2/10 Overall 0/20 (0%) 12/40 (30%) Entries are successful trials / total trials. Neither model receives real-robot fine-tuning; trial counts differ between models. Using additional tools without retraining Neso-27B configuration Average success Gain over RGB-only RGB-only 11.7% — + RGB triangulation 19.2% +7.5 pp + RGB-D grounding 31.7% +20.0 pp + Both plugins 30.8% +19.1 pp Evaluated on a separate six-task RoboDojo subset (120 episodes, 20 per task), using the same checkpoint without retraining. Compact-model efficiency and transfer Metric Neso-4B Neso-27B LIBERO-Spatial success ↑ 71.6% 70.6% Tokens per trajectory ↓ 21,564 42,001 Average interaction steps ↓ 25 42 RoboDojo three-task average success ↑ 2.9% 25.1% Token and step counts are measured on completed LIBERO-Spatial episodes. Neso-4B uses 48.7% fewer tokens per trajectory , while Neso-27B transfers more effectively to RoboDojo. General capabilities before and after robot-use post-training Benchmark Qwen3.5-4B Neso-4B Qwen3.8-27B Neso-27B ERQA 54.0 50.5 60.3 57.0 RealWorldQA 79.5 75.2 83.0 81.3 IFBench 59.2 58.3 77.5 77.2 LiveCodeBench v6 55.8 63.5 90.3 91.1 Scores (%) are rounded to one decimal as in report Figure 9. The reported LiveCodeBench gains before rounding are +7.68 pp for Neso-4B and +0.75 pp for Neso-27B. See the technical report for evaluation protocols and limitations, and the project homepage for robot demonstrations. Acknowledgement Our Neso is built on top of Qwen3.5 , Qwen3.8 , slime , LIBERO , MuJoCo and SGLang . We sincerely appreciate their open-source efforts. Citation @misc{molinx2026neso,\n  title = {Neso: Unlocking Robot-Use Capability in {LLMs} Efficiently via Reinforcement Learning},\n  author = {{MolinX Team}},\n  year = {2026},\n  note = {Technical report}\n}",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.02557",
+      "pdf_url": "https://arxiv.org/pdf/2612.02557",
+      "github_links": [
+        "https://github.com/sgl-project/sglang",
+        "https://github.com/THUDM/slime",
+        "https://github.com/molinx-ai/Neso",
+        "https://github.com/molinx-ai/Neso/blob/main/assets/neso-openarm-trajectory.webp?raw=True",
+        "https://github.com/google-deepmind/mujoco",
+        "https://github.com/molinx-ai/Neso/blob/main/assets/neso-training-pipeline.webp?raw=True",
+        "https://github.com/molinx-ai/Neso/blob/main/assets/neso-technical-report.pdf",
+        "https://github.com/molinx-ai/Neso/blob/main/assets/neso-training-efficiency.webp?raw=True",
+        "https://github.com/molinx-ai/Neso/blob/main/assets/neso-overview.png?raw=True",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.02557",
+      "scraped_at": "2026-12-03T05:59:33.552305"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "paper_url": "https://huggingface.co/papers/2611.30134",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+      "abstract": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.30134",
+      "pdf_url": "https://arxiv.org/pdf/2611.30134",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/LafouCC/WASP"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.30134",
+      "scraped_at": "2026-12-03T05:59:35.436542"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+    "paper_url": "https://huggingface.co/papers/2611.40798",
+    "authors": [],
+    "stars": "5",
+    "details": {
+      "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+      "abstract": "Hi everyone, I am one of the authors. Here is a short tour of the paper. The problem. Articulated 3D assets such as cabinets, appliances, and tools are expensive to author, because every part needs the right pose and scale and every joint needs the right pivot and axis. LLM agents that operate 3D tools can assemble such assets, yet they follow a procedure that a human writes once, so the same mistakes recur on every object. The idea. AgentAssemble lets this procedure, the agent's Skill , improve from its own experience. The agent receives separate part meshes, a reference image, and a kinematic template, and it produces a URDF. Two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill while a Runtime Validator checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator scores every predicted URDF kinematically, and a Skill Evolver rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. A candidate Skill replaces the current one only after it passes a two-layer regression strategy. Results. Through self-improvement alone and without any human edit, the fitness on objects of held-out categories rises from 0.474 to 0.681. Three edits pass the regression strategy during the run, namely render-to-reference image comparison (S3), attachment depth from parent geometry (S6), and circular rims as bearing-axis evidence (S9). Transfer. The improved Skill also raises the Pass Rate and the fitness of other Executor models that use it unchanged. ArtiAssembly. We also introduce a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Links. The project page has a short film and an interactive 3D workbench at https://alaya-lab.github.io/AgentAssemble/ . Code and dataset will be released soon. Questions and feedback are welcome here.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.40798",
+      "pdf_url": "https://arxiv.org/pdf/2611.40798",
+      "github_links": [
+        "https://github.com/AlayaLab/AgentAssemble",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.40798",
+      "scraped_at": "2026-12-03T05:59:37.354019"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+    "paper_url": "https://huggingface.co/papers/2612.03230",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification",
+      "abstract": "4D Gaussian Splatting (4DGS) synthesizes novel views of dynamic scenes in real time, but the Level-of-Detail (LoD) of its renderings is fixed to the spatio-temporal resolution of the training videos. In practice, however, users demand more than novel view synthesis, such as zooming into regions of interest or slowing playback down, which requires rendering views at spatio-temporal resolutions beyond those observed in training, without compromising the compact storage and real-time interactivity of 4DGS. Existing LoD-controllable GS methods address only the spatial axis of static scenes. They either filter detail away for distant views or store several pre-built levels, which increases storage and causes visible discontinuities between levels. To overcome these limitations, we propose STLoD-GS, a spatio-temporal LoD framework for 4DGS based on Test-Time Densification (TTD), which generates finer detail at test time instead of storing it. STLoD-GS builds on a hybrid 4DGS of implicit anchors and explicit Gaussians, which serve as its spatially and temporally extensible parts, respectively. Whenever a view is spatio-temporally magnified, a compact generator splits implicit Gaussians into finer children for spatial LoD, and a lightweight network predicts the position and velocity of each explicit Gaussian at unobserved times for temporal LoD. This Gaussian-wise TTD enables continuous spatio-temporal resolution control without heavy pre-cached detail or separately stored levels, and it also extrapolates robustly beyond the observed resolution. Experiments on five dynamic scene datasets show that STLoD-GS not only outperforms SOTA 4DGS methods but also provides spatio-temporal LoD when zooming in space and time with almost no extra storage.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03230",
+      "pdf_url": "https://arxiv.org/pdf/2612.03230",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/CMLab-Korea/arXiv-STLoD-GS"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03230",
+      "scraped_at": "2026-12-03T05:59:39.176534"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+    "paper_url": "https://huggingface.co/papers/2612.04209",
+    "authors": [],
+    "stars": "93.6k",
+    "details": {
+      "title": "PaddleOCR-VL-1.8: Higher Accuracy, Faster Inference and Broader Language Coverage for Document Parsing",
+      "abstract": "PaddleOCR-VL-1.8 keeps the two-stage design and the 0.9B recognition model of the PaddleOCR-VL series and targets the errors that remain: layout mistakes on photographed and deformed pages, and long-tail content the recognizer rarely sees. Its new layout model, PP-DocLayoutV4, predicts quadrilateral boxes, estimates page geometry for rectification and orders elements by jointly modeling successor and precedence relations. The recognition data are rebuilt around rare characters, ethnic-minority scripts, complex tables and formulas through decontaminated mining, consensus labeling, targeted synthesis and error-driven iteration. PaddleOCR-VL-1.8 scores 97.44 on OmniDocBench v1.6, 94.67 on Real5-OmniDocBench, 91.02 on the 17-language MDPBench and 91.18 on Wild-OmniDocBench, the highest among the specialized OCR models and general-purpose multimodal models we evaluate. It also ranks first on in-house tests of tables, ancient books, rare characters, text lines and text detection, reaches 0.868 (1–CER) on CMLOCRBench, eight Chinese ethnic-minority languages (strongest baseline 0.703), and parses 4.34 pages per second on a single A100 GPU, the fastest among the systems we time.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04209",
+      "pdf_url": "https://arxiv.org/pdf/2612.04209",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/PaddlePaddle/PaddleOCR"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04209",
+      "scraped_at": "2026-12-03T05:59:41.085383"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+    "paper_url": "https://huggingface.co/papers/2611.40797",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Exceeding Structural Pruning for Diffusion Transformers without Training",
+      "abstract": "Hi everyone! We introduce XSP, a framework for structurally compressing pretrained diffusion transformers without gradient-based fine-tuning or distillation. XSP combines architecture-aware pruning with calibration-based local weight reconstruction, focusing on reducing model size and weight memory footprint. On MiniMax-H3-Image, it removes approximately half the model’s parameters while preserving strong image generation and editing quality. We hope this work offers useful insights into gradient-free compression of large generative models, and welcome your feedback !",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.40797",
+      "pdf_url": "https://arxiv.org/pdf/2611.40797",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.40797",
+      "scraped_at": "2026-12-03T05:59:42.953355"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+    "paper_url": "https://huggingface.co/papers/2612.00215",
+    "authors": [
+      "Saksham Singh Kushwaha",
+      "Kai Wang",
+      "Weiguo Pian",
+      "ytian92",
+      "ZijunCui"
+    ],
+    "stars": "10",
+    "details": {
+      "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+      "abstract": "For the past 6 months, we have been working on audio simulation in Isaac Sim. We define a new task: Physically Grounded Audio-Visual Object Removal, which requires a model to remove an object and rewrite the consequences of the removal. We use only our simulated dataset IsaacWave to train our model GRAVITY. And it generalizes to real recordings better than commercial models like Gemini Omni and open-source models like MiniMax on the task. If you like this idea, please feel free to upvote. And thanks to all my collaborators for this amazing work! Website and a tl;dr video: https://zijuncui.com/GRAVITY/ GitHub: https://github.com/ZijunCui02/GRAVITY Dataset: https://huggingface.co/datasets/ZijunCui/IsaacWave",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00215",
+      "pdf_url": "https://arxiv.org/pdf/2612.00215",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ZijunCui02/GRAVITY"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00215",
+      "scraped_at": "2026-12-03T05:59:44.918190"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+    "paper_url": "https://huggingface.co/papers/2612.03426",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+      "abstract": "MemE-WAM combines multiscale visual context with training-only latent transition supervision for efficient long-term memory modeling, achieving state-of-the-art success rates of 87.0% on RMBench and 69.5% on RoboMME, with an optimized inference latency of just 127 ms per action chunk.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03426",
+      "pdf_url": "https://arxiv.org/pdf/2612.03426",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03426",
+      "scraped_at": "2026-12-03T05:59:46.797951"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+    "paper_url": "https://huggingface.co/papers/2611.35928",
+    "authors": [
+      "Ryan A. Rossi",
+      "Franck Dernoncourt",
+      "Vardhan Dongre",
+      "Xiangbo Gao",
+      "Jiayi Zhang"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2611.35928",
+      "pdf_url": "https://arxiv.org/pdf/2611.35928",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/taco-group/VideoBanana"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.35928",
+      "scraped_at": "2026-12-03T05:59:48.521268"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+    "paper_url": "https://huggingface.co/papers/2611.31891",
+    "authors": [
+      "Zhaoxiang Zhang",
+      "Haiquan Wen",
+      "Haochen Wang",
+      "Xiangtai Li",
+      "maxLWSv2"
+    ],
+    "stars": "10",
+    "details": {
+      "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+      "abstract": "Hi everyone! We're excited to share Open-OmniCoach , an open framework for training evidence-seeking omni (audio-visual) video agents that actively find, connect, and correct evidence across long videos. Highlights Active Multi-Span Omni-Perception : Equips Qwen-Omni models with native visual, audio, and joint audio-visual tools ( get_frames , get_audio , get_clip , get_multi_span ) to inspect multiple distant time spans in parallel rather than relying on short clips or sequential search. OmniCoach-240K (248.2K Trajectories + 95.6K Seed QA Tasks) : Combines 230.7K parallel multi-span trajectories and 17.4K student-failure reflection recovery trajectories (avg. video length 8.87 min , >5× longer than prior omni-video trajectory datasets), constructed from fine-grained audio-visual evidence timelines and stepwise error audits. SEPO (Step-Level Evidence-Guided Policy Optimization) : Scales per-turn RL advantages by incremental evidence coverage and temporal localization gains (ΔU), providing fine-grained turn-level credit assignment over trajectory-level RL baselines. Key Results Open OmniAgent-30B (built on Qwen3-Omni-30B-A3B , only 3B active params ): +6.3 pp average gain across 9 benchmarks over Qwen3-Omni ( +13.3 LVBench, +12.2 LVOmniBench, +10.3 Video-MME v2, +9.5 OmniVideoBench), outperforming Qwen3-VL-235B and Qwen3.5-397B on Video-MME v2 ( 44.4% ) and VideoZeroBench L3 ( 12.0% ). Open OmniAgent-7B (built on Qwen2.5-Omni-7B ): +6.3 pp average gain across 5 audio-visual benchmarks ( +11.1 OmniVideoBench, +8.1 Daily-Omni, +8.7 LVBench). Resources 🌐 Project Page & Interactive Trajectory Explorer : https://open-omnicoach.github.io 💻 Code (Harness, SFT, RL, EvalKit) : https://github.com/Open-OmniCoach/omnicoach 🤗 Models & Dataset Collection : https://huggingface.co/collections/Open-OmniCoach/open-omnicoach-6b02b581ecac90284c6009d9 Checkpoints: Open-OmniAgent-30B-A3B | Open-OmniAgent-7B Dataset: OmniCoach-240K Feedback and questions are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.31891",
+      "pdf_url": "https://arxiv.org/pdf/2611.31891",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Open-OmniCoach/omnicoach"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.31891",
+      "scraped_at": "2026-12-03T05:59:50.404366"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.03165",
+    "authors": [
+      "Shuhan Fang",
+      "Zhenwei Wu",
+      "Naiyu Fang",
+      "Haiyang Sun",
+      "Zhongjin Luo"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+      "abstract": "The project page is available at https://dexunison.github.io/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03165",
+      "pdf_url": "https://arxiv.org/pdf/2612.03165",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03165",
+      "scraped_at": "2026-12-03T05:59:52.268605"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "VERVE: Verified Visual Search",
+    "paper_url": "https://huggingface.co/papers/2612.00589",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "VERVE: Verified Visual Search",
+      "abstract": "Visual search training can teach VLMs to hallucinate. We find that leading visual search methods improve fine-grained perception but become worse at recognizing when the queried target doesn’t exist, even underperforming their own base models. We introduce VERVE: Verified Visual Search to measure and mitigate this trade-off. Our benchmarks pair valid visual search queries with minimally edited negative counterparts. VERVE-Train uses GRPO with negative queries and on-policy self-verification to teach models to check whether the question’s premise is supported by the image. Our Qwen3.5-9B-based model achieves 55.3% paired accuracy on VERVE-MCQ, outperforming Gemini-3.7-Flash by 13.8 percentage points. VERVE-Train also reduces hallucinations across six benchmarks while remaining competitive on eight perception benchmarks. We’ve released code, model checkpoints, VERVE-MCQ, and training data. 🌐 Project · 💻 Code · 🤗 Models · 📊 Benchmark",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00589",
+      "pdf_url": "https://arxiv.org/pdf/2612.00589",
+      "github_links": [
+        "https://github.com/ExplainableML/verve",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00589",
+      "scraped_at": "2026-12-03T05:59:54.194276"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+    "paper_url": "https://huggingface.co/papers/2612.04257",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04257",
+      "pdf_url": "https://arxiv.org/pdf/2612.04257",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04257",
+      "scraped_at": "2026-12-03T05:59:56.006094"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
+    "paper_url": "https://huggingface.co/papers/2611.41860",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Do AI Assistants Fetch Empty Pages More? A Pre-Specified Log Study of ChatGPT-User Fetches, Referred Visits and Index Crawls on a Long-Tail Site",
+      "abstract": "Site owners see two separate events in their logs: an AI assistant fetching a page for a user (ChatGPT-User), and a person arriving from the assistant. Prior work counts one or the other. We follow both on the same pages: tens of thousands of YouTube summary pages on glasp.co over four weeks (Oct 27 to Nov 23, 2026), with the analysis plan fixed before the window. Our own prediction failed: pages with no article were not fetched again more often than article pages (adjusted rate ratio 0.84, 95% CI 0.81 to 0.87). Pages with an article received about 1.7x to 2.7x more referred visits. 57.8% of fetched pages had no verified Bingbot or Googlebot crawl in the 28 days before. Limits: pages were not randomized, so these are associations; the visit and crawl results are exploratory because the readout ran late.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.41860",
+      "pdf_url": "https://arxiv.org/pdf/2611.41860",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.41860",
+      "scraped_at": "2026-12-03T05:59:57.883131"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
+    "paper_url": "https://huggingface.co/papers/2612.03464",
+    "authors": [
+      "Chau Yuen",
+      "Yiyang Zhu",
+      "Xin Li"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Radio2Map: Reading 3D Cities from Sparse Radio Measurements with an Image Editor",
+      "abstract": "Project page: https://lixin.ai/Radio2Map/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03464",
+      "pdf_url": "https://arxiv.org/pdf/2612.03464",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03464",
+      "scraped_at": "2026-12-03T05:59:59.813311"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "paper_url": "https://huggingface.co/papers/2612.03471",
+    "authors": [
+      "Jia-Wang Bian",
+      "Wei Chow",
+      "Hao Jiang",
+      "Yuchen Xie",
+      "Xin Li"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+      "abstract": "Project page: https://lixin.ai/PhysVideo/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03471",
+      "pdf_url": "https://arxiv.org/pdf/2612.03471",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03471",
+      "scraped_at": "2026-12-03T06:00:01.788263"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "PROPS: Can Visual Generators Keep the Current Look of a Prop?",
+    "paper_url": "https://huggingface.co/papers/2611.29665",
+    "authors": [
+      "Zefeng Zhang",
+      "Yiqian Zhang",
+      "Keyan Zhou",
+      "Dianyi Wang",
+      "Xiangzhao Hao"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "PROPS: Can Visual Generators Keep the Current Look of a Prop?",
+      "abstract": "Swap a prop two shots ago, then ask a visual generator what happens next without restating how that prop looks. Closed image generators execute the new action on 87.5% to 89.4% of sides yet score only 39.3% to 50.4% overall. On PROPS, 2,257 pairs of twin histories ending on the same request with two different looks of one prop, all 34 open and closed systems show prop drift. Before fine-tuning, 20 of 25 open systems stay below 10%, SenseNova-U1.5 falls from 45.9% on opening props to 2.1% on replaced ones, and GPT-5.6 with GPT Image 2.5 reaches 71.0% on the 600-pair split. Fine-tuning SenseNova-U1.5 on PROPS-Train, our 80,250-chain training set, raises it from 26.7% to 47.0% overall and to 49.4% on the 600-pair split against 50.4% for Nano Banana 2. Code and both datasets are out now.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.29665",
+      "pdf_url": "https://arxiv.org/pdf/2611.29665",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.29665",
+      "scraped_at": "2026-12-03T06:00:03.679644"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+    "paper_url": "https://huggingface.co/papers/2612.04360",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "AnyH: One Action-Chunking Policy for Any Execution Horizon",
+      "abstract": "AnyH makes the execution horizon of an action-chunking policy a runtime input. One set of weights generates a chunk for any horizon in [2, 32] in a single network pass, including horizons never seen in training, so a controller can lengthen the horizon to cover inference delay and shorten it when the scene moves fast. Code: https://github.com/Enderfga/AnyH Project page: https://enderfga.cn/AnyH",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04360",
+      "pdf_url": "https://arxiv.org/pdf/2612.04360",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Enderfga/AnyH"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04360",
+      "scraped_at": "2026-12-03T06:00:05.483064"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+    "paper_url": "https://huggingface.co/papers/2612.02425",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+      "abstract": "We characterize the latent computational dynamics underlying CoT reasoning in LLMs, bridging the gap between autoregressive token generation and looped latent reasoning. Through this lens, we study how reasoning trajectories evolve, how they relate to underlying error landscapes, and what this reveals about the computations driving LLM reasoning. Check out our project page for interactive visualizations of reasoning trajectories: https://prateekhumane.github.io/latent-reasoning-dynamics/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.02425",
+      "pdf_url": "https://arxiv.org/pdf/2612.02425",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.02425",
+      "scraped_at": "2026-12-03T06:00:07.333038"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+    "paper_url": "https://huggingface.co/papers/2611.41228",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+      "abstract": "Spatial answers do not uniquely determine the world they describe: two visual histories can agree on when a sink and a plant appeared together but not on which way the observer turned. Trained on one answer at a time, a model can therefore merge histories that other questions must tell apart, which we call query-induced state aliasing. We instead cast spatial representation learning as relational state identification: a representation should keep every distinction that a family of grounded operations needs. WorldIDE, an 8B vision-language model fine-tuned on four complementary relation families (categorical, metric, trajectory, and observer motion) with source-verifiable targets, improves mean accuracy on OST-Bench, UCS-Bench, and SIS-Bench by 13.25 points over its matched base model. Controlled history pairs show that WorldIDE better separates histories that differ in timing, and geometric probes find that models with similar accuracy can recover spatial quantities with different consistency. In short, relations teach what single answers leave out, and probes reveal what accuracy alone hides.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.41228",
+      "pdf_url": "https://arxiv.org/pdf/2611.41228",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.41228",
+      "scraped_at": "2026-12-03T06:00:09.143497"
+    },
+    "scraped_date": "2026-12-03"
+  },
+  {
+    "title": "Pattern Recognition of Battery Material Dynamics in Global Trade Data",
+    "paper_url": "https://huggingface.co/papers/2612.02530",
+    "authors": [
+      "Muhammad Sukri Bin Ramli"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Pattern Recognition of Battery Material Dynamics in Global Trade Data",
+      "abstract": "Rapid industrial electrification has reorganized global trade in lithium, cobalt, nickel, graphite, manganese, and finished lithium-ion accumulators into a tightly coupled, multi-tier network. Integrating 157,608 annual bilateral trade flows (2017-2025) across 17 six-digit Harmonized System (HS) codes with 452,298 monthly customs records (2021-2025), import-dependency flags, statutory tariff schedules, and mineral price indices, this study demonstrates how capability proximity governs both supply-chain concentration and 2025 trade-policy rerouting. Across 1,153 active economy-years, three quantitative findings establish this structural mechanism. First, non-negative matrix factorization paired with spherical clustering identifies four durable functional roles (silhouette score = 0.6008, bootstrap Adjusted Rand Index = 0.9954) exhibiting 88.73% out-of-sample persistence into 2025. Second, downstream cell concentration nearly doubles (HHI: 0.2021 to 0.3873), while capability-based product-space proximity consistently outperforms gravity, latent-factor, and neural link-prediction baselines in forecasting newly formed 2024 and 2025 trade corridors (AUROC = 0.9096 and 0.9238, Precision@50 = 1.00). Third, when 2025 statutory tariffs reach 173.4% in North American Market NA-1, cell imports from East Asian Manufacturing Hub E-1 fall by $4.55B (-27.7%) and reroute directly through predictable Asian capability hubs; concurrently, continuous-time stock-adjustment modeling diagnoses irreversible post-2023 lithium supply hysteresis alongside monotonic logistic dominance capture in nickel intermediates (60.0% global share, out-of-sample MAE = 0.0313).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.02530",
+      "pdf_url": "https://arxiv.org/pdf/2612.02530",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.02530",
+      "scraped_at": "2026-12-03T06:00:11.011911"
+    },
+    "scraped_date": "2026-12-03"
   }
 ]
