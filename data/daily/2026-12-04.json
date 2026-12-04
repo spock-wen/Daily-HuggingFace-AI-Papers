@@ -1,0 +1,742 @@
+[
+  {
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "paper_url": "https://huggingface.co/papers/2612.05086",
+    "authors": [],
+    "stars": "11",
+    "details": {
+      "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+      "abstract": "“What if this district floods? Show me the areas likely to be affected.” Answering that question requires understanding the place, reasoning about the event, and choosing a viewpoint that reveals its consequences. Introducing Seoul World Model 2 (SWM2) : Agentic Simulation of a Real City from Ground to Sky. From a short instruction, SWM2 agent retrieves terrain and building records, derives scenario constraints, and plans a camera route. It then creates simulation drafts: retrieved city images edited to illustrate the event’s extent and progression while preserving the surrounding cityscape. A video world model brings these drafts to dynamic video via modeling continuous motion and interactions. One model can cover both street and aerial cityscapes: a falling tree viewed from the road, or flooding observed across a district. 📖 arXiv link: arxiv.org/abs/2612.05086 🌍 Project page: seoul-world-model-2.github.io 💻 Github repo: https://github.com/naver-ai/seoul-world-model-2 (will be released soon)",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05086",
+      "pdf_url": "https://arxiv.org/pdf/2612.05086",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/naver-ai/seoul-world-model-2"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05086",
+      "scraped_at": "2026-12-04T06:39:35.836896"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+    "paper_url": "https://huggingface.co/papers/2611.41659",
+    "authors": [],
+    "stars": "15",
+    "details": {
+      "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+      "abstract": "Time to Ground: Can GUI Grounding Match Human Efficiency? GUI agents locate targets on screen again and again, so every grounding step adds to task time. Existing grounding benchmarks mostly report accuracy. We ask whether agents can ground as fast and as accurately as people. We introduce ScreenSpot-Efficiency (SS-E) and the H-GATE metric: 9,160 tasks from real screen recordings , covering 36 scenario types on 6 platforms (Windows, macOS, Ubuntu, iOS, iPadOS, Android). Routine and time-sensitive grounding. 4,011 tasks have a valid action window, such as skipping an ad or clicking an undo control before it expires, so a correct location must also arrive on time. Human reference times. 11 experts completed every task in SS-E and in 4 existing benchmarks (ScreenSpot-v2, ScreenSpot-Pro, OSWorld-G, VisualWebBench). H-GATE scores correctness and latency together against the per-task expert time, on a 0–100 scale. Findings from 38 models, 87 inference configurations and 7 GPU types: On SS-E, the best model (Qwen3.5-397B-A17B on H200) reaches 43.0 H-GATE and 42.2% accuracy. Human experts reach 66.2 and 99.0%. Requiring the answer to fall inside the valid window lowers accuracy by 5.5–14.3 points for every configuration in our main table. Thinking and zoom-in generally reduce efficiency. Zoom-in raised accuracy in all nine pairs we tested and lowered H-GATE in all nine. The most efficient model depends on the hardware, and mixture-of-experts models show strong efficiency potential. 🌐 Project page and leaderboard: https://dang-ai.github.io/ScreenSpot-Efficiency/ 💻 Code: https://github.com/DANG-ai/ScreenSpot-Efficiency-Code 🤗 Benchmark: https://huggingface.co/datasets/DDAI-D/ScreenSpot-Efficiency",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.41659",
+      "pdf_url": "https://arxiv.org/pdf/2611.41659",
+      "github_links": [
+        "https://github.com/DANG-ai/ScreenSpot-Efficiency-Code",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.41659",
+      "scraped_at": "2026-12-04T06:39:37.700300"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+    "paper_url": "https://huggingface.co/papers/2612.03411",
+    "authors": [],
+    "stars": "78",
+    "details": {
+      "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
+      "abstract": "🧸 USDCraft v2 turns a photo or a text prompt into a simulation-ready everyday object, from towels, plush toys and squeeze bottles to headphones, cables and bags that combine rigid, rod, shell and volume parts in one asset. All kinds of everyday objects : cloth, cords, soft toys, thin-walled containers and mixed rigid/soft objects, each part with its own physical model, all in one Isaac Sim asset. Fast and cheap : with GPT-6.2 Astra, one object takes 2–4 minutes and about $0.3 on average. No simulation during generation : the self-improving harness carries the fixes from earlier simulation failures, so generated objects pass our simulation stability tests over 90% of the time without running a simulator in the loop. Open everyday-object library : we release USDCraft-Daily-10K , simulation-ready OpenUSD assets of everyday objects that load into Isaac Sim and simulate stably out of the box. Project Page: https://nvlabs.github.io/USDCraft/v2/ Code: https://github.com/NVlabs/USDCraft Dataset: https://huggingface.co/datasets/nvidia/USDCraft-Daily-10K",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03411",
+      "pdf_url": "https://arxiv.org/pdf/2612.03411",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NVlabs/USDCraft"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03411",
+      "scraped_at": "2026-12-04T06:39:39.638110"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+    "paper_url": "https://huggingface.co/papers/2612.03907",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+      "abstract": "Hi everyone! We are the authors of Recurloop Transformer ( arXiv:2612.03907 ) from Zhongguancun Academy, ZGCI, USTC, PKU, UCAS, and NJU. How far can we push parameter efficiency at fixed parameter count? Recurloop unifies vertical depth loops (Looped Transformer) and horizontal cross-token state loops in one shared-weight backbone—so each token both thinks deeper and passes its refined state to the next token. 1.3B (130B tokens) beats larger open base models: 55.65% 10-task mean—surpassing Qwen3.5-2B-Base (53.60%) overall and on all 4 math/code tasks, ARLoop-1.2B (52.24%) , Huginn-3.5B (36.35%) , and Qwen3-1.7B-Base (51.90%) using just 0.36% of Qwen3's tokens and 1.9% of its FLOPs. >2× FLOP efficiency across 113M–1.3B: Outperforms Standard and Looped baselines at every scale under matched tokens and FLOPs, reaching 2.39× FLOP efficiency on fixed data (400M) and 2.0× with zero data repetition (113M, ~1.7–1.8× effective dense capacity). Reasoning gains far outstrip loss (~5× state tracking): At matched FLOPs (1.3B, same 1.30 val CE), Recurloop leads plain Looped by +13.6 on GSM8K, +8.2 on CORE22, and +9.8 on Extended46 (43/46 wins). On updated-state Entity Tracking (Boxes) , it hits 24.1% vs 4.9% for both Standard and Looped ( ~5× ), and 34.8% on scratchpad-free CRUXEval-O Direct (+10.5 over Standard). \"Differential amplifier\" two-stream design: Naive single-stream cross-token feedback degrades Looped baselines due to token-vs-history conflict. Our asymmetric two-stream keeps an unperturbed token stream and a gated RMS-rescaled feedback stream—preserving token fidelity ( 82.8% ) while amplifying carried history 2.2× and doubling multi-hop gradient retention. Fast on H100 (training & inference): 31%–42% BF16 MFU ( 1.64×–1.85× wall-clock training speedup to matched loss). Parallel KV full-prefix decoding adds +7.6 points on math/code at 1.3B, speeds up 4K decoding by up to 108.6× over recomputation, and retains 87%–93% of single-pass cached speed ( 148.1 tok/s at 1.3B). Open-source release: Paper · Models (113M–1.3B) · 130B-Token Data · Code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03907",
+      "pdf_url": "https://arxiv.org/pdf/2612.03907",
+      "github_links": [
+        "https://github.com/zgcagi/Recurloop",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03907",
+      "scraped_at": "2026-12-04T06:39:41.650653"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "paper_url": "https://huggingface.co/papers/2612.05163",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+      "abstract": "This paper introduces EviPilot, an embodied agent system trained to gather and reason over visual evidence through a unified code-based harness. By combining supervised fine-tuning with agentic reinforcement learning on visual question-answering tasks, the model learns to compose perception and spatial tools, inspect execution feedback, and revise its computations in a persistent Python workspace. The resulting capabilities transfer to closed-loop embodied tasks in VIGIL and EmbodiedBench without simulator rollouts during initial post-training, demonstrating how interactive reasoning over fixed visual inputs can support decision-making in dynamic environments.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05163",
+      "pdf_url": "https://arxiv.org/pdf/2612.05163",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05163",
+      "scraped_at": "2026-12-04T06:39:43.439574"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+    "paper_url": "https://huggingface.co/papers/2612.05396",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+      "abstract": "WBench-Long benchmarks interactive world models on continuous first-person navigation from 1 minute to 1 hour. 840 sessions over 120 scenes, across 7 duration tiers (1, 3, 5, 10, 20, 40, 60 min) Planned revisits built from inverse action sequences, with gated verification, to test long-horizon spatial memory 15 metrics in 4 dimensions, evaluated on 17 open-weight models Findings: 8 of 17 models hit a native generation limit (150–512 s) and must restart, losing scene memory; revisiting after long intervals remains hard even for the best model Leaderboard: https://meituan-longcat.github.io/WBench/long/#leaderboard Dataset: https://huggingface.co/datasets/meituan-longcat/WBench-Long",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05396",
+      "pdf_url": "https://arxiv.org/pdf/2612.05396",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/meituan-longcat/WBench-Long"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05396",
+      "scraped_at": "2026-12-04T06:39:45.117250"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Rethinking Active Perception with Passive VLMs",
+    "paper_url": "https://huggingface.co/papers/2612.03306",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Rethinking Active Perception with Passive VLMs",
+      "abstract": "Pretrained VLMs already know how to explore. They just need to be asked the right way. Deciding where to look is often handed to a separate exploration strategy, and the VLM only answers. We let the VLM make that decision itself. Before each move, it says what evidence it is looking for and what it expects to see. After the move, it checks whether it saw that. That's enough. On ESI-Bench (2,420 questions, 17 tasks), Qwen3.8-27B comes within 0.7 points of its accuracy with oracle views. On held-out scenes, it beats the strongest of five exploration baselines by 11.2 points while taking fewer actions. On a real mobile manipulator, it answers 66.9% of questions, against 71.9% with oracle views. Project page: https://leesangoh.github.io/rethinking-active-perception/ Code: https://github.com/Leesangoh/rethinking-active-perception-code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03306",
+      "pdf_url": "https://arxiv.org/pdf/2612.03306",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Leesangoh/rethinking-active-perception-code"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03306",
+      "scraped_at": "2026-12-04T06:39:46.800280"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "paper_url": "https://huggingface.co/papers/2612.05675",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "abstract": "The blog: https://zhengkid.github.io/dream-folding-bench/ https://zhengkid.github.io/dream-folding-bench-rna/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05675",
+      "pdf_url": "https://arxiv.org/pdf/2612.05675",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/google-research/dream-folding-bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05675",
+      "scraped_at": "2026-12-04T06:39:48.551664"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+    "paper_url": "https://huggingface.co/papers/2612.02821",
+    "authors": [],
+    "stars": "68",
+    "details": {
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "abstract": "We’re releasing DR Tulu 2, a fully open 4B deep research agent trained entirely in simulation with long-horizon RL, without live web access or teacher distillation! We introduce DR-Anything, a framework that automatically turns document collections into diverse research tasks and simulated search environments, enabling us to scale RL across general web, science, and finance. 🌐 No sim-to-real gap. Agents trained in simulation match or even outperform those trained with live search when evaluated on the live web. ⚡ 260× cheaper training and 233× faster search compared to live web APIs. 📈 State of the art among open agents on 9 out of 10 deep research benchmarks, outperforming specialized agents nearly 10× its size. Arxiv: https://arxiv.org/abs/2612.02821v1 Blog: https://allenai.org/blog/dr-tulu2 Code: https://github.com/allenai/dr-tulu2 Hugging Face Collections: https://huggingface.co/collections/allenai/dr-tulu-2",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.02821v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02821",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/allenai/dr-tulu2"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.02821",
+      "scraped_at": "2026-12-04T06:39:50.399201"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.04347",
+    "authors": [
+      "Jia-Wang Bian",
+      "Huanyi Zheng",
+      "Donny Y. Chen",
+      "Weijie Wang",
+      "Duochao Shi"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+      "abstract": "We present TTT-Drive , a feed-forward framework for long-horizon dynamic urban scene reconstruction using Test-Time Training (TTT) scene memory. Key highlights: Local-to-Global TTT Scene Memory : Consolidates synchronized multi-camera views locally per timestep, then accumulates long-range temporal evidence into linear-complexity TTT fast weights — scaling cleanly up to 16s (96 views) where attention-based baselines run OOM. Motion-Aware Dynamic Gaussian Modeling : Separates static/dynamic Gaussians and propagates moving actors with source-agnostic object-motion cues (works with both GT cues and automatically estimated cues), paired with dynamic-focused supervision. Strong Quality, Generalization & Efficiency : Outperforms feed-forward baselines on long-horizon nuScenes and zero-shot Waymo / Argoverse 2 evaluations, achieving a 5.9× speedup (20.6 ms/view) and 35.4% lower peak memory than DGGT on 8s sequences. Project page: https://aim-uofa.github.io/TTT-Drive/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04347",
+      "pdf_url": "https://arxiv.org/pdf/2612.04347",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/aim-uofa/TTT-Drive"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04347",
+      "scraped_at": "2026-12-04T06:39:52.166362"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+    "paper_url": "https://huggingface.co/papers/2612.05439",
+    "authors": [
+      "Xue Jiang",
+      "Ziqi Ye",
+      "Jue Chen",
+      "Haojia Wei",
+      "Lan Luo"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "AirViewCars: Aerial Views for Active Fine-Grained Vehicle Recognition",
+      "abstract": "🚀 Elon Musk wants to make cars fly. But is AI ready to recognize cars from the sky? Introducing AirViewCars, a real-world multi-view aerial benchmark for fine-grained vehicle recognition and active perception. 🚗 68 brands, 315 car models, 1,998 real vehicles, and 138,897 aerial images in the evaluation set. 📐 Explicit viewpoint annotations for spatial reasoning and multi-view recognition. 🔄 If the first view is insufficient, AI must actively decide where to look next. 🌍 Real-world references for evaluating cross-view consistency in future driving world models. As autonomous driving moves toward the sky, AI needs to learn not only what it sees, but also where to look next. 🌐 Project: https://rileyluolan.github.io/AirViewCars/ 📄 Paper: https://arxiv.org/abs/2612.05439 #SpatialIntelligence #ActivePerception #FlyingCars #WorldModels",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05439",
+      "pdf_url": "https://arxiv.org/pdf/2612.05439",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05439",
+      "scraped_at": "2026-12-04T06:39:53.889945"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Grounded Policy Learning for Computer Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.04357",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Grounded Policy Learning for Computer Use Agents",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04357",
+      "pdf_url": "https://arxiv.org/pdf/2612.04357",
+      "github_links": [
+        "https://github.com/yanghyeonseo/GPL",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04357",
+      "scraped_at": "2026-12-04T06:39:55.643797"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "TensorLean: Formal Verification of Production GPU Kernels",
+    "paper_url": "https://huggingface.co/papers/2612.05654",
+    "authors": [],
+    "stars": "174",
+    "details": {
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "abstract": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model to compute PTX memory updates and proves their functional correctness against the specification over reals with SMT solvers. Finally, TensorLean extends the correctness guarantee to the kernel's actual floating-point PTX via inductive round-off bound inference. For scalability, TensorLean further automatically infers tile-loop invariants and decomposes proof goals via user-provided assertion hints. We mechanize the PTX semantics and soundness proofs in Lean 4 and evaluate TensorLean on 2,078 kernel instances covering all 143 kernels in FlashAttention-2, -3, and -4, DeepSeek DeepGEMM, and LinkedIn Liger Kernel. It proves 1,180 instances correct and uncovers 66 unique, previously unknown correctness bugs in 888 of the remaining instances, all reported to developers.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05654",
+      "pdf_url": "https://arxiv.org/pdf/2612.05654",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/TensorLean/TensorLean"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05654",
+      "scraped_at": "2026-12-04T06:39:57.454719"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Native Autoregressive Few-step Video Diffusion Model",
+    "paper_url": "https://huggingface.co/papers/2612.04334",
+    "authors": [
+      "Yaowei Li",
+      "Jun-hao Zhuang",
+      "Sijin Chen",
+      "Wayne-King",
+      "Haoyuwu"
+    ],
+    "stars": "17",
+    "details": {
+      "title": "Native Autoregressive Few-step Video Diffusion Model",
+      "abstract": "𝐖𝐡𝐚𝐭 𝐢𝐟 causal video models never needed bidirectional video pretraining? Meet 𝐍𝐀𝐑, the first complete native AR video pipeline from pretraining to few-step distillation.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04334",
+      "pdf_url": "https://arxiv.org/pdf/2612.04334",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/CIntellifusion/Native-AR-Video"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04334",
+      "scraped_at": "2026-12-04T06:39:59.222277"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+    "paper_url": "https://huggingface.co/papers/2612.00725",
+    "authors": [
+      "Haojian Huang",
+      "Haodong Wang",
+      "r1234chen"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
+      "abstract": "PuzzleMixEscape is a 3D escape-room benchmark designed for multimodal large models, featuring 94 interactive levels. Models must explore rooms from a first-person perspective, utilizing discovered clues and items to solve puzzles and ultimately escape the room. Project Page : https://r1234chen.github.io/PuzzleMixEscape Code : https://github.com/r1234chen/PuzzleMixEscape Dataset : https://huggingface.co/datasets/r1234chen/PuzzleMixEscape arXiv : https://arxiv.org/abs/2612.00725",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.00725",
+      "pdf_url": "https://arxiv.org/pdf/2612.00725",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/r1234chen/PuzzleMixEscape"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.00725",
+      "scraped_at": "2026-12-04T06:40:01.016921"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+    "paper_url": "https://huggingface.co/papers/2612.04657",
+    "authors": [
+      "Anh Totti Nguyen",
+      "JP Lewis",
+      "Logan Bolton",
+      "Brandon Collins",
+      "Mohammad Reza Taesiri"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "PixelProof: Visual Question Generation through Forward-Inverse Agreement",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04657",
+      "pdf_url": "https://arxiv.org/pdf/2612.04657",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04657",
+      "scraped_at": "2026-12-04T06:40:02.803563"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+    "paper_url": "https://huggingface.co/papers/2612.02243",
+    "authors": [],
+    "stars": "15",
+    "details": {
+      "title": "What and Where: Side-Decoupled Language-Image Pre-Training",
+      "abstract": "SdLIP, a vision encoder that decouples visual representation into composer tokens for semantic inforamtion (\"what\") and patch tokens for spatial inforamtion (\"where\") — two token pathways, one visual representation. With the same controlled training recipe, we validate SdLIP on 32 benchmarks covering multimodal understanding, spatial intelligence, robotics, segmentation, and depth estimation. Specifically, SdLIP matches SigLIP2 on multimodal understanding (59.0 vs. 59.3 average) while clearly surpassing SigLIP2, DINOv3, and WebSSL on the spatial intelligence (53.6 average) and robotics (85.3 average) axes, and retaining DINOv3-level dense prediction. Moreover, SdLIP-256px-Qwen3-8B-SI reaches 71.4 on VSI-Bench and SdLIP-256px-Qwen3-2B-SI reaches 67.4 on VSI-Bench with a inference speed of 3 FPS.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.02243",
+      "pdf_url": "https://arxiv.org/pdf/2612.02243",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/hku-sail/SdLIP"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.02243",
+      "scraped_at": "2026-12-04T06:40:04.542095"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+    "paper_url": "https://huggingface.co/papers/2611.32562",
+    "authors": [],
+    "stars": "26",
+    "details": {
+      "title": "Sol^{3}: Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing",
+      "abstract": "Sol³ is a training-free sparse attention method for video diffusion models. It uses block relevance and variation in keys and values to decide where a block-level approximation is sufficient. For blocks that need a closer look, Sol³ selects individual tokens for exact attention and represents the remaining tokens with a weighted approximation. On Wan2.2 image-to-video generation, Sol³ achieves up to 3.07× attention speedup over FlashAttention.",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.32562",
+      "pdf_url": "https://arxiv.org/pdf/2611.32562",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/FofGofx/sol3"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.32562",
+      "scraped_at": "2026-12-04T06:40:06.307280"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Agentic Geometric Perception",
+    "paper_url": "https://huggingface.co/papers/2612.06322",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Agentic Geometric Perception",
+      "abstract": "Existing geometric perception methods rely on a fixed inference procedure designed in advance, limiting their ability to handle challenging or unexpected inputs. Instead, we let an agent search over the inference procedure itself . Given a single input and existing vision models as tools, the agent writes, executes, and refines a tailored program for that input without any task-specific training.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06322",
+      "pdf_url": "https://arxiv.org/pdf/2612.06322",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06322",
+      "scraped_at": "2026-12-04T06:40:08.042924"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+    "paper_url": "https://huggingface.co/papers/2611.41695",
+    "authors": [
+      "Liang Fan",
+      "Li Luo",
+      "Gaohui Liang",
+      "Peiwei Lin",
+      "Runyu Chen"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+      "abstract": "Where is the cable now if it stayed inside a pouch that moved from the desk to the shelf? Dynamics-Claw follows changes like this in streaming first-person video, even when the object leaves the camera's view. A 4D state graph connects persistent object identities with their spatial states over time, the interactions that changed them, and the observations that support each update. Two loops around a frozen vision-language model update the graph as video arrives and use graph operators to retrieve, compute, and verify the states needed to answer a question. Best overall accuracy among the compared methods on UCS-Bench, OVO-S-Bench, and Beyond3D. Ablations show that event processing, access to the state graph, and graph operators each contribute. Project page · Overview video · Interactive examples",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.41695",
+      "pdf_url": "https://arxiv.org/pdf/2611.41695",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/RunyuChen/Dynamics-Claw"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.41695",
+      "scraped_at": "2026-12-04T06:40:09.984428"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "paper_url": "https://huggingface.co/papers/2612.06312",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+      "abstract": "TL;DR: We train an expressive, action-controllable world model from scratch in under 50 GPU hours on a single GH200 , with no pretrained video model and no privileged game-engine state. ⚡ WDDQ ( W orld D iffusion D one Q uick) generates Minecraft video conditioned on keyboard, mouse-button, and camera actions. Three design choices make training compute-efficient: A highly compressed latent space: Every 4 frames are encoded into a single 12×20 latent with 32 channels (384× compression), so the world model operates on compact latents instead of raw pixels. Predict once, then denoise: A causal predictor computes a next-latent prediction once, while a smaller diffuser runs across the denoising steps, conditioned on that prediction. Tube-masked predictor training: We drop half the predictor’s input tokens during training, using the same masked positions across frames. This reduces training compute while preserving generation quality: FVD 63.4, compared with 64.9 without masking. Against open-weight Minecraft world models, from the same start frames with the same actions, WDDQ reaches FVD 63.4 (MineWorld 104.9, Oasis 365.1) and mean Action F1 0.812, and roughly halves mouse-control error. 🎮 We hope this makes world model research more accessible to labs with limited compute budgets.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06312",
+      "pdf_url": "https://arxiv.org/pdf/2612.06312",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/PLAN-Lab/WDDQ"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06312",
+      "scraped_at": "2026-12-04T06:40:11.743257"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "KnowinAgent-for-RoboDojo Technical Report",
+    "paper_url": "https://huggingface.co/papers/2612.01893",
+    "authors": [
+      "Wenqian Li",
+      "Haojian Huang",
+      "Yehang Zhang",
+      "Chenxu Wang",
+      "Chunyang Zhang"
+    ],
+    "stars": "11",
+    "details": {
+      "title": "KnowinAgent-for-RoboDojo Technical Report",
+      "abstract": "We present KnowinAgent-for-RoboDojo (KARD), an embodied-agent harness for bimanual manipulation built around a fixed vision-language model (VLM) without demonstrations or weight updates. A coding agent controls both arms through short Python programs with immediate outcome checks, delegating fine contact alignment to a local agent under explicit step and motion limits. During scored practice, the agent edits instructions and Python helpers through interaction; cross-run review removes scene-specific coordinates and angles before freezing the skill for testing. At test time, active wrist views and calibrated 3D tools estimate object poses from RGB images alone, while stage budgets and home-return checks bound recovery. In local evaluation across 270 RoboDojo episodes (54 task variants), the RSI version of KARD with GPT-6 Astra achieves a mean score of 87.60/100 (82.8% success rate) from a median of two practice episodes and reuses standard-layout skills unmodified on 11 of 12 randomized variants. Without demonstrations, KARD also achieves 95.0% average success across 10 RoboTwin 2.0 tasks and improves the open-weight Qwen3.8-Flash-Next on RoboDojo from 31.4 to 36.8. Physical trials demonstrate online correction under grasp slip, transparent-object depth failure, and occlusion.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.01893",
+      "pdf_url": "https://arxiv.org/pdf/2612.01893",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Robo-Harness/KnowinAgent-for-RoboDojo"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.01893",
+      "scraped_at": "2026-12-04T06:40:13.406307"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.04415",
+    "authors": [],
+    "stars": "26",
+    "details": {
+      "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+      "abstract": "Modern agentic robotics combines System 2 (slow reasoning) and System 1 (fast execution). Yet the two often fall out of sync, with planners issuing commands inconsistent with the evolving world state as System 1 executes actions. InSync trains System 2 to stay in sync with System 1 by anticipating and adapting to the outcomes of its actions. We achieve this through reinforcement learning with turn-level feedback from a world-state verifier. The verifier is only used during training, and System 1 remains frozen. InSync achieves SOTA performance among open-weight models on EB-ALFRED (83.7%) using only a 4B model. On RoboLab-120 (Vague), InSync more than doubles the success rate with π₀.₅ (13.9% → 30.3%) and achieves top-3 on RoboLab (40.8%) with Cosmos3-Nano-Policy. Beyond in-domain performance, InSync generalizes to unseen environments, tasks, and even low-level policies. Notably, a planner trained with π₀.₅ transfers zero-shot to Cosmos3-Nano-Policy, improving its success rate from 20.6% to 35.8%. Everything is open-source now. Check it out at https://insync-robotics.github.io",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04415",
+      "pdf_url": "https://arxiv.org/pdf/2612.04415",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/InSync-robotics/InSync"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04415",
+      "scraped_at": "2026-12-04T06:40:15.230018"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+    "paper_url": "https://huggingface.co/papers/2612.06293",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning",
+      "abstract": "Not all tokens in a VLM are worth seeing, and we narrow down which ones you can get rid of in object centric VQA tasks!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06293",
+      "pdf_url": "https://arxiv.org/pdf/2612.06293",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/insait-institute/halotok"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06293",
+      "scraped_at": "2026-12-04T06:40:17.082455"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+    "paper_url": "https://huggingface.co/papers/2612.06314",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+      "abstract": "Higher-resolution images typically mean more visual tokens and more expensive diffusion transformers. ScaleTok studies how quickly that token budget actually needs to grow. A controlled comparison across image geometries. Using Continuous Aspect-Aware Positional Embeddings (CAPE), ScaleTok compares fixed, square-root, and linear allocation, with each tokenizer configuration trained jointly across resolutions and aspect ratios. Sublinear scaling offers a better quality–compute tradeoff. At 512 × 512, square-root allocation approaches linear reconstruction fidelity and achieves comparable generation FID using 512 instead of 1,024 visual tokens , with approximately 53% lower estimated DiT-XL FLOPs per denoising step . Capacity inside the tokenizer matters too. Holding class-name content and visual budgets fixed, additional padded text positions improve larger-image reconstruction FID under fixed and square-root allocation, but worsen it under linear allocation. This suggests a register-like role when the visual budget is constrained. Explore the project, interactive comparisons, and visual examples",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.06314",
+      "pdf_url": "https://arxiv.org/pdf/2612.06314",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.06314",
+      "scraped_at": "2026-12-04T06:40:18.739197"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2611.34778",
+    "authors": [],
+    "stars": "46",
+    "details": {
+      "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+      "abstract": "Hi everyone — first author here! Just as coding and computer-use agents discovered that harness engineering matters as much as the base model, robot-use agents face an even harder interface problem: bridging high-level VLM reasoning with fast, continuous low-level VLA/WAM control. Rather than proposing another ad-hoc wrapper, we ran a systematic empirical study across 470,000+ rollouts , 8 simulation benchmarks (267 tasks) , 8 VLMs , and 15 VLA/WAM checkpoints to map out 7 practical design principles for embodied harnesses—covering action interfaces, perception/context, code structure, pre-test evolution, selective online rescue, and when to simply let the base policy run. We package these findings into X-Harness and open-source the evaluation suite, 15k+ evolved policies , and 1.45M+ rollout logs so the community doesn't have to repeat the search from scratch: Project Page (interactive study): https://google-research.github.io/x-as-policies/ Codebase (NumPy-only core): https://github.com/google-research/x-as-policies HF Dataset (policies & rollout logs): https://huggingface.co/datasets/yuxianglai117/x-as-policies Would love to hear your thoughts on harness design for robotics!",
+      "arxiv_page_url": "https://arxiv.org/abs/2611.34778",
+      "pdf_url": "https://arxiv.org/pdf/2611.34778",
+      "github_links": [
+        "https://github.com/google-research/x-as-policies",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2611.34778",
+      "scraped_at": "2026-12-04T06:40:20.503309"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+    "paper_url": "https://huggingface.co/papers/2612.04946",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+      "abstract": "We introduce PreVision , a training approach that internalizes product-level world modeling directly into a coding agent's reasoning, forecasting official test outcomes and rendered product behavior rather than noisy tool observations. On ProWM-Bench (569 items across SWE-bench Multimodal and held-out SWE-rebench V2 + ScaleSWE repositories), PreVision improves trial-level agent success over Agent-SFT by +10.4 pp on SWE-MM (54.7% -> 65.1%) and +7.7 pp on held-out repositories (56.9% -> 64.6%) while also improving product-level prediction. Code: https://github.com/SIMONLQY/PreVision Benchmark Dataset: https://huggingface.co/datasets/simonlqy/ProWM-Bench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04946",
+      "pdf_url": "https://arxiv.org/pdf/2612.04946",
+      "github_links": [
+        "https://github.com/SIMONLQY/PreVision",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04946",
+      "scraped_at": "2026-12-04T06:40:22.262537"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+    "paper_url": "https://huggingface.co/papers/2612.03383",
+    "authors": [
+      "Changda Zhou",
+      "Tingquan Gao",
+      "Cheng Cui",
+      "Yongkun Du",
+      "Jiyu Zhuang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "D^2RO: Local-Global Dual-Relation Reading Order Prediction in End-to-End Document Layout Analysis",
+      "abstract": "D2RO, a hierarchical dual-relation framework on a purely visual, query-based analyzer: it jointly predicts both relations from shared element queries and coordinates local paths with global order via a Successor-to-Relative (S2R) module, while a four-point box supports relation reasoning under real-world distortions.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03383",
+      "pdf_url": "https://arxiv.org/pdf/2612.03383",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03383",
+      "scraped_at": "2026-12-04T06:40:24.065286"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+    "paper_url": "https://huggingface.co/papers/2612.05410",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Learning to Speak Before Learning to Read: Conversational Speech Pretraining for Text-to-Speech",
+      "abstract": "Author here. Caesura learns to speak before it learns to read. A 515M speech LM is first pretrained on ~96k hours of conversational audio with no text, then fine-tuned as TTS on 7k hours of transcribed speech. Every new input starts at zero, so fine-tuning begins exactly from the pretrained model. With the same budget, pretraining beats training from scratch on loss and UTMOS (+0.9) but not on single-take WER. The paper also covers what didn't work. Both models (621M TTS, 515M text-free) and the code are Apache-2.0: TTS model: https://huggingface.co/manifestro/caesura-0.6B Text-free model: https://huggingface.co/manifestro/caesura-0.5B-pretrain Code: https://github.com/Manifestro/caesura Samples: https://manifestro.io/models/caesura Questions welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05410",
+      "pdf_url": "https://arxiv.org/pdf/2612.05410",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Manifestro/caesura"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05410",
+      "scraped_at": "2026-12-04T06:40:25.857247"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+    "paper_url": "https://huggingface.co/papers/2612.05048",
+    "authors": [
+      "Weiran Huang",
+      "Haoyang Su"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Native Draft Architectures for Speculative Decoding in the Coding Era",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05048",
+      "pdf_url": "https://arxiv.org/pdf/2612.05048",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Hoyant-Su/Spancast"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05048",
+      "scraped_at": "2026-12-04T06:40:27.520017"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+    "paper_url": "https://huggingface.co/papers/2612.05164",
+    "authors": [
+      "Qizhi Pei",
+      "Tianyao Cai",
+      "Zonglin Li",
+      "Zhenyu Wu",
+      "Xiaoran Shang"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games",
+      "abstract": "We introduce GameStation, a benchmark for fine-grained evaluation of multimodal agents on long-horizon tasks in modern video games. It comprises 130 tasks across nine games covering puzzle and spatial reasoning, strategic planning, compositional execution, and sensorimotor control, with task templates supporting further expansion. Furthermore, we introduce GameStationHarness (GSH), an extensible harness designed to support reliable agent execution on game tasks spanning hundreds or thousands of interaction rounds.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05164",
+      "pdf_url": "https://arxiv.org/pdf/2612.05164",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/xrose3159/GameStation"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05164",
+      "scraped_at": "2026-12-04T06:40:29.224311"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+    "paper_url": "https://huggingface.co/papers/2612.05210",
+    "authors": [
+      "Wei-Shi Zheng",
+      "Guanghui Ren",
+      "Ruoyu Qi",
+      "Liulei Li",
+      "Yuye Li"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+      "abstract": "TL;DR: By pairing a cache-aware draft student with a single batched teacher step ( Draft-and-Correct Decoding ), SpecWAM cuts 10-step WAM inference down to 1 teacher call ( 23.7× faster ) while costing <1 GPU-hour and 3.3M parameters to train— over 180× cheaper than one-step student distillation, with teacher-level accuracy .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.05210",
+      "pdf_url": "https://arxiv.org/pdf/2612.05210",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.05210",
+      "scraped_at": "2026-12-04T06:40:30.963561"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+    "paper_url": "https://huggingface.co/papers/2612.03578",
+    "authors": [
+      "James M. Rehg",
+      "Xiang Li",
+      "Jieyu Zhang",
+      "Weikai Huang",
+      "wwwwzr409"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+      "abstract": "🚀 Excited to introduce Complete3D, a unified framework for faithful 3D scene reconstruction and completion from incomplete real-world observations. Beyond 3D reconstruction, we demonstrate its applications in laser scan completion and embodied navigation, bridging real-world perception and functional simulation environments.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.03578",
+      "pdf_url": "https://arxiv.org/pdf/2612.03578",
+      "github_links": [
+        "https://github.com/Ziruiwang409/Complete3D",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.03578",
+      "scraped_at": "2026-12-04T06:40:32.648137"
+    },
+    "scraped_date": "2026-12-04"
+  },
+  {
+    "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+    "paper_url": "https://huggingface.co/papers/2612.04814",
+    "authors": [],
+    "stars": "19",
+    "details": {
+      "title": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+      "abstract": "The problem. Speculative decoding is hard to make work in the settings where generation is most expensive: High-throughput serving. At large batch sizes, the drafter's compute and its separate draft KV cache compete with the target for the same GPU, and speedups shrink as concurrency grows. Online RLVR. The policy changes every step, so a drafter trained once goes stale and its acceptance drops ( speculative drift ). Speed vs. quality of the draft. Autoregressive or multi-step diffusion drafters model dependencies between draft tokens but need sequential steps. Single-pass parallel drafters (Medusa, Speculative Streaming, DFlash) are fast, but they predict each position independently, while the target verifies the window as a prefix: one early miss discards the rest. DStreamer is a lossless, single-pass diffusion drafter: a small adapter that reads the target model's own KV cache, so it needs zero draft KV cache . We warm-start it with consistency distillation, then train it with acceptance-aligned RL : the drafter is treated as a policy and rewarded for paths that the target accepts under autoregressive verification. Drafting stays one pass, but probability moves toward proposals that survive verification. DStreamer++ keeps running this objective during RLVR, so the drafter follows the policy, and rollouts stay exact on-policy samples. Results Serving: under vLLM continuous batching (Qwen3-4B), DStreamer traces the outer throughput frontier against EAGLE-3 and DFlash across concurrencies 64–1024, reaching up to 3.8× the aggregate throughput of autoregressive decoding at matched per-request rate, with zero draft KV cache. Online RLVR: 1.93–2.15× end-to-end speedup across Qwen3-4B/8B/14B (8×H100), with final policy quality preserved. Code, vLLM integration, MLX port and training scripts are open source: 💻 Code: https://github.com/apple-aiml-research/ml-dStreamer 🤗 Models: https://huggingface.co/apple/dStreamer 📝 Interactive blog: https://apple-aiml-research.github.io/ml-dStreamer/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.04814",
+      "pdf_url": "https://arxiv.org/pdf/2612.04814",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/apple-aiml-research/ml-dStreamer"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.04814",
+      "scraped_at": "2026-12-04T06:40:34.370835"
+    },
+    "scraped_date": "2026-12-04"
+  }
+]
