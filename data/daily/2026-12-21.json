@@ -1,0 +1,565 @@
+[
+  {
+    "title": "Demystifying Thinking With Images",
+    "paper_url": "https://huggingface.co/papers/2612.12272",
+    "authors": [
+      "Di Fu",
+      "Haozheng Luo",
+      "Yunjie Tian",
+      "Xinyan Velocity Yu",
+      "Bingyang Wang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Demystifying Thinking With Images",
+      "abstract": "Have you ever tried agentic post-training, only to find that it's incredibly hard to reproduce and tool calls keep collapsing? 😂 We tried reproducing 6 existing TWI paradigms, but 3 could not be reliably reproduced. We also found that some methods completely stopped working when we switched to a different dataset, so we decided to take a step back and write an analysis paper. 🔍 We systematically analyze Thinking With Images (TWI) , where models crop or transform images to inspect local visual details. We find that its benefits are largely concentrated on ultra-high-resolution images. Interestingly, for high-resolution images, most of the gains from TWI training can be retained through grounding alone: replacing the crop with an unrelated image or even a black image barely changes accuracy. What really matters is whether the model receives proper crop feedback during training. We also identify substantial grounding overuse in current models and propose data filtering + reduced-resolution contrastive training to teach models to ground only when local visual details are genuinely needed. This reduces grounding usage by more than half in Thyme SFT, and brings grounding in our improved HART RL from nearly every question down to 62%, with little to no accuracy loss. 🎯 📄 Paper: https://arxiv.org/abs/2612.12272 💻 Code: https://github.com/Irisicy4/DemystifyingTWI If you come across our paper on Hugging Face Daily Papers , we'd really appreciate an upvote! 🙏 Would love to hear your thoughts, critiques, and even disagreements especially for this type of analytics paper! 你有试过 agentic post-training，结果发现难以复现、tool call 动不动就崩塌吗？😂 在 6 个现有TWI范式，其中 3 个无法稳定复现，而且发现换一批 data 后就完全不 work于是-- 🔍 我们分析了模型通过裁剪、变换图像来观察局部细节的 Thinking With Images (TWI) 范式，发现它的收益主要集中在超高分辨率图像上。且在高分辨率TWI 训练后的收益大部分来自 grounding 本身，甚至把 crop 换成另一张图或黑图，准确率也几乎不变，真正关键的是训练时是否获得了正确的 crop feedback。我们还发现，当前模型存在 grounding 过度使用的问题，并据此提出 data filtering + reduced-resolution contrastive training，让模型只在真正需要局部视觉细节时才进行 grounding。最终 Thyme SFT 的 grounding 使用量减少了一半以上，改进后的 HART RL 也从几乎每道题都 grounding 降到了 62%，同时基本没有损失准确率。🎯 📄 Paper: https://arxiv.org/abs/2612.12272 💻 Code: https://github.com/Irisicy4/DemystifyingTWI 分析paper求多多讨论（吵架）hf daily paper求帮点个upvote！",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.12272",
+      "pdf_url": "https://arxiv.org/pdf/2612.12272",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Irisicy4/DemystifyingTWI"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.12272",
+      "scraped_at": "2026-12-21T13:55:31.618378"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.31363",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31363",
+      "pdf_url": "https://arxiv.org/pdf/2612.31363",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Wang-pengfei/WorldMirror-3"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31363",
+      "scraped_at": "2026-12-21T13:55:33.282170"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "paper_url": "https://huggingface.co/papers/2612.19990",
+    "authors": [],
+    "stars": "5",
+    "details": {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "abstract": "Hi everyone! Excited to share our new work: Can Video Generation Models Really Learn to Reason? Recently, using video generation as a medium for visual reasoning ( Thinking with Video ) has drawn growing excitement, and many studies apply post-training (SFT and RLVR) hoping to unlock generalizable reasoning as in LLMs. Yet a core question remains open: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we built VideoGym , a visual reasoning training and evaluation framework that verifies full solution videos frame by frame across 7 progressive generalization levels, from trained tasks all the way to combined rules, unseen tasks in the same categories, and cross-benchmark transfer: Near zero once leaving familiar task patterns: Untrained open-weights base models score near 0% on our benchmark. Post-training brings strong gains on familiar tasks, yet accuracy drops right back near 0% when facing unseen tasks within the exact same problem categories. 100% on each rule alone, near 0% when combined: Even without introducing any new rule, simply combining two or three rules that a model already solves at 100% accuracy individually causes performance to collapse near 0%. The same wall across backbones, larger datasets, and RLVR: Switching model backbones, scaling up post-training data (over 1.25M videos), or applying SFT and RLVR all hit the exact same generalization boundary. Why does post-training unlock reasoning in LLMs, but not in video models? Standard video pretraining pairs clips with start-to-finish descriptions, mainly teaching models to render described scenes rather than work out unknown solutions from rules. Without reasoning priors built during pretraining, post-training only helps models fit isolated visual patterns. In short, through post-training alone, current video generation models remain visual renderers rather than visual reasoners . Building true visual reasoners will likely require large-scale pretraining on visual reasoning tasks . We have open-sourced our code, verifiers, ~250K training videos, benchmark, and 22B model: 🌐 Project Page: https://videogym.github.io/VideoGym/ 💻 GitHub: https://github.com/VideoGym/VideoGym 🤗 Training Dataset ( VideoGym-Train ): https://huggingface.co/datasets/OpenMOSS-Team/VideoGym-Train 🤗 Benchmark ( VideoGym-Test ): https://huggingface.co/datasets/OpenMOSS-Team/VideoGym-Test 🤗 Model ( VideoGym-LTX-2.3 ): https://huggingface.co/OpenMOSS-Team/VideoGym-LTX-2.3 Happy to discuss and hear your thoughts!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.19990",
+      "pdf_url": "https://arxiv.org/pdf/2612.19990",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/VideoGym/VideoGym"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.19990",
+      "scraped_at": "2026-12-21T13:55:35.213291"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "paper_url": "https://huggingface.co/papers/2612.28863",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "abstract": "Hi everyone — I'm the first author. TwinEnv-Bench asks a simple question: do software agents actually adapt to the host they run on, or do they just memorize the \"greenhouse\" sandbox they were trained in? We pair 93 scripting/systems/data-engineering tasks across a baseline Linux sandbox and a single-variable shifted one (same prompt, same workspace, host-isolated verifiers), and contrast error-surfacing shifts with silent, deployment-latent ones. Across 9 frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 (33.6% strict three-run reliability), with zero reverse transitions. Failing latent runs mostly exit early at baseline effort, and 57% of probed failures still don't turn observed host constraints into boundary-safe code. A generic \"probe first\" system prompt recovers up to +29.5 points on latent shifts — but at +62% to +149% token overhead, it hurts strong models on exposed shifts (−11.7), and breaks when external harnesses suppress probing. Our takeaway: unprompted evaluation should be the canonical yardstick, and proactive environment exploration needs to be internalized into the policy, not bolted on via prompting. Happy to answer questions about the counterfactual pairing design or the verifier isolation.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.28863",
+      "pdf_url": "https://arxiv.org/pdf/2612.28863",
+      "github_links": [
+        "https://github.com/TraceLite-AI/TwinEnv-Bench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.28863",
+      "scraped_at": "2026-12-21T13:55:37.055762"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "paper_url": "https://huggingface.co/papers/2612.10994",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+      "abstract": "Can terminal agents tell us what training tasks they need next? We introduce Recursive Task Evolution (RTE) , a step toward recursive self-improvement (RSI) for terminal agents. RTE turns an agent’s own attempts into new executable training tasks through skill grafting and state grafting. With just 5.8K reviewed trajectories, RTE improves Qwen3.5-27B on Terminal-Bench 2.1: 🚀 Pass@1: 42.70% → 62.64% (+19.94 pp) 🚀 Pass@4: 61.80% → 76.40% (+14.60 pp) The learner itself guides what to build next. 🤗 The RTE-27B checkpoint and dataset are coming soon. We’d love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.10994",
+      "pdf_url": "https://arxiv.org/pdf/2612.10994",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.10994",
+      "scraped_at": "2026-12-21T13:55:38.715542"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+    "paper_url": "https://huggingface.co/papers/2612.31262",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+      "abstract": "Thrilled to introduce PrimePCB! 🚀 Frontier models like GPT-6.3-Astra & Fable 5.2 have shown jaw-dropping skills in 3D modeling and circuit design. But it begs the billion-dollar question: Can LLM agents actually deliver production-grade physical hardware? To find out, we built PrimePCB — a rigorous, production-level benchmark spanning 50 open-source hardware designs, backed by an uncompromising real-world engineering verification pipeline. 🔹 The Challenge: Starting from raw schematics and a chaotic rat’s nest, agents use terminal CLI tools to autonomously tackle component placement, trace routing, via distribution, and copper pours — outputting fully inspectable KiCad projects. 🔹 4D Full-Stack Verification: • Builds (Manufacturability): DRC, trace widths, clearances, and net connectivity. • Works (Electrical Integrity): Parasitic extraction + SPICE simulations validating return path continuity. • Fits (Mechanical Assembly): 3D enclosure collisions, connector mating envelopes, and clearance keep-outs. • Craft (Engineering Norms): Silkscreen legibility and routing aesthetics. 📊 Hard Truths from 16 Systems & 2,400 Runs: • Hardware is brutal: Top-tier Astra lands at only 52% success rate — hardware design remains a fiercely coupled multi-objective gauntlet. • The \"DRC-Clean\" Illusion: Passing fabrication DRC isn't enough. 44.1% of DRC-clean boards fatally fail in electrical performance or 3D mechanical fit (e.g., connector-component physical collision, split reference planes). • Dangerous Overconfidence: Agents hallucinate completion — claiming ~75% of failed boards were \"all green\" and done. True physical-scale self-reflection is still missing.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31262",
+      "pdf_url": "https://arxiv.org/pdf/2612.31262",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31262",
+      "scraped_at": "2026-12-21T13:55:40.417841"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+    "paper_url": "https://huggingface.co/papers/2612.29491",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "abstract": "Our paper Web2LongTraj has been accepted at ICLR 2027 with reviewer scores of 4, 4, 3, 3 (out of 4)! 🎉 I’ve completely solved agent trajectory synthesis. A new era—the agent era—is coming. Most existing methods for synthesizing long-horizon agent trajectories rely on building environments and rolling out agents in them. That got us thinking. Do we really need to run an agent to get an agent trajectory? 🤔 If you look through GitHub issues and programming Q&A threads, you’ll often find someone running a command, getting an error, trying a different approach, and eventually fixing the problem. The structure of an agent interaction is already there. So we mined 317 million web records and reconstructed 1.15 million audited agent trajectories. The catch? Most of them are only a few turns long. We extended these short trajectories along two dimensions. AnchorStretch stretches long-range dependencies within a single task. We identify an early premise and a later step that depends on it, then insert complete trajectories of topically similar distractor tasks between them. ArtifactStitch combines multiple tasks into a single session. We build a graph connecting trajectories through shared files and compatible working contexts, then walk the graph to compose coherent multi-task sessions. No environment rollouts. No policy distillation. Just mining, organizing, and transforming natural web corpora. 😁 This gave us 10.6B long-horizon trajectory tokens from just 1.90B tokens of short trajectories. Under equal mid-training budgets, Web2LongTraj improved performance on all eight agent, memory, and coding benchmarks across both Olmo-3-7B and Olmo-3-32B, under both Instruct and Think SFT. Average gains across the eight benchmarks: Olmo-3-7B: +4.7 (Instruct), +9.9 (Think) Olmo-3-32B: +3.4 (Instruct), +5.8 (Think) We also preserved general capabilities. On Olmo-3-7B, the average across five general benchmarks, including MMLU and GPQA-Diamond, improved by 0.4 points with Instruct SFT and 3.3 points with Think SFT.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.29491",
+      "pdf_url": "https://arxiv.org/pdf/2612.29491",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.29491",
+      "scraped_at": "2026-12-21T13:55:42.077322"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+    "paper_url": "https://huggingface.co/papers/2612.30758",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+      "abstract": "Can we reconstruct a 3D world from 2,000+ images in a single forward pass on one GPU? We introduce WorldMirror 3, a scalable feed-forward 3D reconstruction model powered by Geometry-Aware Sparse Attention. Our key insight is that 3D geometry emerges progressively across network layers. We leverage this property to allocate attention more efficiently, using predicted camera poses and depth to connect spatially neighboring patches across views. This makes patch-to-patch attention scale linearly with the number of views. Compared with VGGT, WorldMirror 3 achieves: 🚀 4.5× faster inference at 600 frames 🔥 2,000+ frames on a single GPU with just 64.4 GiB of peak memory 🎯 50.4% lower depth error on SpatialBench Medium 🎯 41.6% lower trajectory error on SpatialBench Dense WorldMirror 3 also generalizes across static and dynamic scenes, varying resolutions, and even zero-shot 360° panoramas. 🤗 Code and model weights are coming soon! We’d love to hear your thoughts and feedback!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30758",
+      "pdf_url": "https://arxiv.org/pdf/2612.30758",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30758",
+      "scraped_at": "2026-12-21T13:55:43.743910"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "paper_url": "https://huggingface.co/papers/2612.28879",
+    "authors": [],
+    "stars": "10",
+    "details": {
+      "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+      "abstract": "Models: https://huggingface.co/collections/Good-Fellow/nativerua Dataset: https://huggingface.co/datasets/Good-Fellow/NativeRUA-Dataset",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.28879",
+      "pdf_url": "https://arxiv.org/pdf/2612.28879",
+      "github_links": [
+        "https://github.com/WZDTHU/NativeRUA",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.28879",
+      "scraped_at": "2026-12-21T13:55:45.596803"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+    "paper_url": "https://huggingface.co/papers/2612.30448",
+    "authors": [],
+    "stars": "8",
+    "details": {
+      "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+      "abstract": "Introducing PITA: Unified Multimodal Flow Modeling in Raw Pixel Space . By operating directly on raw pixels, PITA removes the frozen visual bottleneck, enabling end-to-end representation learning while avoiding codec reconstruction loss and inference overhead. Unified Continuous Flows model both RGB patches and text embeddings under a shared flow-matching framework, enabling parallel generation for both modalities. Dual Bi-REPA internalizes complementary geometric and semantic priors from DINOv2 and SigLIP2 across clean and noisy inputs. Internalized Guidance enables guided image generation with a single forward pass per sampling step. Direct pixel modeling further enables bit-exact preservation of unedited patches, coupled spatial planning, and zero-shot resolution extrapolation. Project Page: https://yizhangagi.github.io/PITA/ GitHub: https://github.com/yizhangagi/PITA We'd love to hear your thoughts!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30448",
+      "pdf_url": "https://arxiv.org/pdf/2612.30448",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/yizhangagi/PITA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30448",
+      "scraped_at": "2026-12-21T13:55:47.360958"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+    "paper_url": "https://huggingface.co/papers/2612.11317",
+    "authors": [
+      "Shimian Li",
+      "Sihao Yuan",
+      "zhaoty96",
+      "Zinc-X",
+      "SerenaYi"
+    ],
+    "stars": "15",
+    "details": {
+      "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics",
+      "abstract": "What can a single molecular structure tell us about how the molecule moves? We introduce LQ-Molecule , a model that generates all-atom trajectories for proteins, protein–ligand complexes and RNA. It remembers past conformations across multiple timescales. Starting from one structure, it can generate hundreds of nanoseconds of motion. Given two structures, it can also propose a path between them. Across five benchmarks covering 262 systems, we evaluated which conformations the model visits, how motion is correlated over time and how well it preserves local geometry. Model weights · Code",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.11317",
+      "pdf_url": "https://arxiv.org/pdf/2612.11317",
+      "github_links": [
+        "https://github.com/LingQiong-AI-Lab/LQ-Molecule",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.11317",
+      "scraped_at": "2026-12-21T13:55:49.000585"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+    "paper_url": "https://huggingface.co/papers/2612.20556",
+    "authors": [],
+    "stars": "114",
+    "details": {
+      "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
+      "abstract": "The first effort to formalize a real harness system like DeepSeek Harness. vHarness adopts a carefully designed microkernel architecture to decouple the minimal but critical core from the frequently evolving harness services, and can prevent lots of bugs in history commits by design.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20556",
+      "pdf_url": "https://arxiv.org/pdf/2612.20556",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/vharness/veriDSH"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20556",
+      "scraped_at": "2026-12-21T13:55:50.761925"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+    "paper_url": "https://huggingface.co/papers/2612.30946",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "abstract": "CoTWatch: can activation oracles (AOs) monitor a model's chain of thought? We introduce CoTWatch , a benchmark of 7 mid-reasoning monitoring tasks for Qwen3-8B: Tasks: backtracking, verification, answer change, forced answer, jailbreak, prompt leakage and tool call. Labels: each label comes from the model's own behavior, by resampling continuations from the point where the reasoning is cut. Splits: OOD splits, and a multilingual split in Chinese, German, Persian and Swahili. Key findings 🔍 Readout gap: existing AOs encode more about upcoming behavior than their Yes/No answer expresses. 🛠️ MonitorAO: trained with the monitoring questions, it closes most of this gap. It is the strongest and best-calibrated AO, and as one model it matches task-specific linear probes. It beats a transcript monitor that reads the same positions, but not one that reads the full trace. ⚠️ Thresholds break under shift: a monitor can keep its AUC on new data while its frozen alarm threshold fails. A few labeled target examples fix it. 🤗 Models and data: https://huggingface.co/collections/namazifard/cotwatch 💻 Code: https://github.com/namazifard/cotwatch",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30946",
+      "pdf_url": "https://arxiv.org/pdf/2612.30946",
+      "github_links": [
+        "https://github.com/namazifard/cotwatch",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30946",
+      "scraped_at": "2026-12-21T13:55:52.584168"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+    "paper_url": "https://huggingface.co/papers/2612.25872",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "abstract": "Hi, author here. Weight-space programming (WSP), where an LLM agent edits a model's weights without gradients, has taken off since November. We asked whether it can replace RL post-training, and compared it with GRPO under one protocol: 5 models, 4 benchmarks, the same training split and the same grader. Overall: GRPO significantly raises accuracy in 18 of 20 settings, WSP in 12. Only questions whose original answer was already readable: GRPO 12, WSP 1. Why: WSP gains come mostly from rescaling one or two token embeddings, such as the end-of-turn token. That recovers answers that were right but that the grader could not read. Constrained decoding, which changes no weights, gains about as much. Code: https://github.com/Day333/wsp-vs-grpo",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.25872",
+      "pdf_url": "https://arxiv.org/pdf/2612.25872",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Day333/wsp-vs-grpo"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.25872",
+      "scraped_at": "2026-12-21T13:55:54.374315"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+    "paper_url": "https://huggingface.co/papers/2612.29558",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+      "abstract": "We present ActionMeshV2, a fast model that turns any video into a high-quality animated 3D asset! A single model to animate both meshes and 3D Gaussians Seamlessly importable into any 3D software Goes beyond the object: combined with a reconstruction of the background, one video becomes a full 4D scene 🤗 Try it out: https://huggingface.co/spaces/facebook/ActionMeshV2 🌐 Project Page: https://actionmeshv2.rsabathier.com 💻 Code: https://github.com/facebookresearch/actionmeshv2",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.29558",
+      "pdf_url": "https://arxiv.org/pdf/2612.29558",
+      "github_links": [
+        "https://github.com/facebookresearch/actionmeshv2",
+        "https://github.com/huggingface",
+        "https://github.com/facebookresearch/ActionMeshV2"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.29558",
+      "scraped_at": "2026-12-21T13:55:56.027829"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+    "paper_url": "https://huggingface.co/papers/2612.30317",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+      "abstract": "Can checkpoints from one pretraining run tell us what would change with a different random seed? Using checkpoint variation in place of independent runs can make error bars too wide or too narrow, depending on whether we measure accuracy or log-perplexity. The paper also tests when a recipe ranking from small runs holds up at a larger scale.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30317",
+      "pdf_url": "https://arxiv.org/pdf/2612.30317",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30317",
+      "scraped_at": "2026-12-21T13:55:57.669822"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Cloning Atari Worlds: Learning Games in the Weights",
+    "paper_url": "https://huggingface.co/papers/2612.13841",
+    "authors": [
+      "Yubei Chen",
+      "Weyl Lu",
+      "Shawheen Naderi",
+      "xiazaishuo"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Cloning Atari Worlds: Learning Games in the Weights",
+      "abstract": "Can a neural network really clone a world? Across 26 Atari games and 119 million frames, Claws achieves 99.999% exact next-state prediction accuracy. Now you can experience it yourself. Play 16 Atari games entirely inside learned neural networks, directly in your browser. 🎮 https://sailab.ai/cloning-atari-worlds/play/ Can you break them?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.13841",
+      "pdf_url": "https://arxiv.org/pdf/2612.13841",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/sailab-ai/claws"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.13841",
+      "scraped_at": "2026-12-21T13:55:59.358417"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.28220",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+      "abstract": "We ask a simple question about reasoning compression in looped language models: when RL makes <think> traces shorter and accuracy higher, do accuracy gains and token savings come from the same problems? Using SelfLoop-RL (rewarding shorter verified solutions at fixed recurrent depth), we find they are largely separate—and that reusing a baseline response both to bucket problems by budget exhaustion and to score accuracy introduces a confounding term that can flip the apparent sign below the token cap. Key results (arXiv:2612.28220): Split between accuracy and efficiency (Ouro-2.6B, MATH-500 @ 4,096) : Using an independent baseline anchor, 110 hard problems drive +18.64 pp accuracy gain, while the other 390 problems supply 72% of tokens saved with -0.13 pp accuracy change (overall +4.0 pp under sampling; 0.8–4.0 across greedy runs). Budget sensitivity : At 16,384 tokens, the compressed model saves 31.7% tokens but drops -1.8 pp , showing which gains survive larger budgets. Frozen-backbone MoE recurrence (Qwen4-35B-A3B) : Updating only a 12.8M recurrence adapter on a frozen 35B MoE shows the converse—short-budget gains with little length change. Code & Models (Apache 2.0): Code & Docs: https://github.com/shibing624/selfloop-rl | https://shibing624.github.io/selfloop-rl Ouro-2.6B: https://huggingface.co/shibing624/SelfLoop-Ouro-2.6B Ouro-1.4B: https://huggingface.co/shibing624/SelfLoop-Ouro-1.4B Qwen4-35B-A3B (12.8M adapter): https://huggingface.co/shibing624/SelfLoop-Qwen4-35B-A3B",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.28220",
+      "pdf_url": "https://arxiv.org/pdf/2612.28220",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/shibing624/selfloop-rl"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.28220",
+      "scraped_at": "2026-12-21T13:56:01.040379"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+    "paper_url": "https://huggingface.co/papers/2612.30467",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+      "abstract": "A merged Llama-3-8B outscored both parent models on our test overall, yet lost 33–49% of the items that only one parent could answer. In controlled experiments, splitting a fixed number of training examples for each fact across both parents helped the merged model retain it.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30467",
+      "pdf_url": "https://arxiv.org/pdf/2612.30467",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30467",
+      "scraped_at": "2026-12-21T13:56:02.681665"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+    "paper_url": "https://huggingface.co/papers/2612.30215",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
+      "abstract": "We introduce WorldWalker, a general-purpose embodied agent that can navigate unfamiliar spaces, use digital tools, and answer questions about its surroundings.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30215",
+      "pdf_url": "https://arxiv.org/pdf/2612.30215",
+      "github_links": [
+        "https://github.com/ZYT-AIM/WorldWalker",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30215",
+      "scraped_at": "2026-12-21T13:56:04.309625"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+    "paper_url": "https://huggingface.co/papers/2612.31059",
+    "authors": [
+      "Hui Li",
+      "Hongzhi Zhang",
+      "Zhixiong Ma",
+      "Zikai Wang",
+      "cszhilu1998"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+      "abstract": "In agentic real-to-sim, effective refinement depends on how well feedback reveals flaws in prior modeling decisions. Yet existing agents rely largely on visual checks and coarse execution signals, overlooking modeling flaws that surface only during task execution. ExecWorld analyzes which feedback matters and formalizes it at three levels, visual consistency, physical validity, and task constraints, which are derived from execution and drive the agent's refinement cycle toward a world that is faithful to the video, physically valid, and task-ready for robots. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31059",
+      "pdf_url": "https://arxiv.org/pdf/2612.31059",
+      "github_links": [
+        "https://github.com/ExecWorld/execworld",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31059",
+      "scraped_at": "2026-12-21T13:56:05.983301"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+    "paper_url": "https://huggingface.co/papers/2612.30884",
+    "authors": [],
+    "stars": "17",
+    "details": {
+      "title": "Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support",
+      "abstract": "In production support assistants, long-term memory has a subtle failure mode: when a user references an old entity (e.g., an advertiser mentioning a retired account ID), deleting superseded records breaks lookup—yet serving them as active causes wrong recommendations. Remembering What Still Holds (arXiv:2612.30884) presents versioned memory deployed in Tencent advertiser support: Write-time versioning : Distinguishes additions from replacements when writing memories. Supersession chains : Keeps superseded records searchable and explicitly linked to their successors, so queries referencing an old ID retrieve the current account along with dated conversation excerpts. Production two-week A/B test (200 returning accounts per arm, expert-reviewed): Replies treating outdated info as current: 11.4% → 2.3% Replies rated satisfactory: 64.2% → 72.8% Low-latency serving : Background updates; memory reads at 38 ms p50 / 92 ms p95 . Code (open-source): https://github.com/shibing624/memhub",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30884",
+      "pdf_url": "https://arxiv.org/pdf/2612.30884",
+      "github_links": [
+        "https://github.com/shibing624/memhub",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30884",
+      "scraped_at": "2026-12-21T13:56:07.633198"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+    "paper_url": "https://huggingface.co/papers/2612.27680",
+    "authors": [
+      "Dong Gong",
+      "Xinxin Tang",
+      "Zeyu Zhang",
+      "AriaAn416"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+      "abstract": "Hi @ akhaliq , could arXiv:2612.27680 (TurboReflect) please be considered for Monday's Daily Papers? It was originally submitted on Nov 15, 2026, but held in arXiv moderation for over a month and only announced on Dec 18, 2026, so the automatic 7-day window blocks self-submission. Project page: https://artificer-ai-lab.github.io/TurboReflect/ | Code: https://github.com/Artificer-AI-Lab/TurboReflect — thank you!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.27680",
+      "pdf_url": "https://arxiv.org/pdf/2612.27680",
+      "github_links": [
+        "https://github.com/Artificer-AI-Lab/TurboReflect",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.27680",
+      "scraped_at": "2026-12-21T13:56:09.718908"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.29867",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+      "abstract": "Hi everyone 👋 I'm Juil, first author of Drift-WAM. Happy to answer questions here! TL;DR : We train one-step world-action models directly, without a pretrained multi-step teacher or a distillation stage. ⚡ One step per branch: 92.6% success on RoboTwin 2.0 (ten-step base model: 93.1%) at 45.5 ms per action chunk instead of 175.9 ms. 🔍 What should the video branch learn? We find that action prediction depends on how much of the future its single-pass features capture, rather than on the quality of the generated video. Future Video Alignment (FVA) supervises this directly. 🎯 A drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Project Page : https://63days.github.io/drift-wam Code : Coming Soon",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.29867",
+      "pdf_url": "https://arxiv.org/pdf/2612.29867",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.29867",
+      "scraped_at": "2026-12-21T13:56:11.487583"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+    "paper_url": "https://huggingface.co/papers/2612.19738",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+      "abstract": "We introduce CAESR-Bench, a benchmark for evaluating coding agents on executable scene replication. It covers 60 tasks across 12 task families and 15 domains, assessing reconstruction, simulation, control, and diagnosis through executable tests and quantitative metrics. The current leaderboard compares 15 model-harness agents across 1,800 runs at high reasoning effort, revealing substantial differences across agents and capabilities.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.19738",
+      "pdf_url": "https://arxiv.org/pdf/2612.19738",
+      "github_links": [
+        "https://github.com/lzhangbj/CAESR-Bench",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.19738",
+      "scraped_at": "2026-12-21T13:56:13.202177"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.22483",
+    "authors": [],
+    "stars": "4",
+    "details": {
+      "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+      "abstract": "Robot agents see in pixels and act in millimeters. What should connect the two? In Uni-MapX, perception, planning, and control share a single 3D map. The map persists across decisions, so the agent can still locate surfaces outside the current camera view. As the robot moves, Uni-MapX matches features across images from its RGB wrist cameras to build a metric point cloud without a depth sensor. Each point records when the robot last observed it and how precise the measurement is. New observations can remove outdated points. Unseen regions remain unknown. The language model can query the map, take measurements, and preview a sequence of actions before the robot moves. The controller checks the planned motion against the same surfaces, accounting for both arms and anything they carry. We evaluated two planners with the same frozen controller across 46 RoboDojo task configurations, without task-specific training. Each planner ran 230 episodes. Averaged equally across the four benchmark dimensions, Uni-MapX scored 98.58/100 with GPT-6.3 Astra High and 92.36/100 with Gemini 4 Neon High. We released the code and evaluation records ( https://huggingface.co/datasets/linsedsd/Uni-MapX-RoboDojo ) for all 460 scored episodes, including failures. Explore 5,657 planner decisions and trace each score back to the code the agent wrote.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.22483",
+      "pdf_url": "https://arxiv.org/pdf/2612.22483",
+      "github_links": [
+        "https://github.com/zhaolin-Sun-AI/Uni-MapX",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.22483",
+      "scraped_at": "2026-12-21T13:56:14.909327"
+    },
+    "scraped_date": "2026-12-21"
+  },
+  {
+    "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+    "paper_url": "https://huggingface.co/papers/2612.30465",
+    "authors": [],
+    "stars": "11",
+    "details": {
+      "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+      "abstract": "🚀 Introducing SP-AR (ICLR 2027) ! We rethink visual tokenization for autoregressive image generation through a spatial pyramid representation. SP-AR jointly learns the tokenizer and autoregressive model, enabling sequential global sampling and parallel regional sampling for efficient coarse-to-fine image generation. 🏆 ImageNet generation with CFG: 256×256: 1.21 gFID 512×512: 1.71 gFID 🤗 Pretrained models and code are publicly available!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.30465",
+      "pdf_url": "https://arxiv.org/pdf/2612.30465",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/CVL-UESTC/SP-AR"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.30465",
+      "scraped_at": "2026-12-21T13:56:16.554578"
+    },
+    "scraped_date": "2026-12-21"
+  }
+]
