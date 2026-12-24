@@ -23620,5 +23620,759 @@
       "scraped_at": "2026-12-23T12:57:25.821388"
     },
     "scraped_date": "2026-12-23"
+  },
+  {
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "paper_url": "https://huggingface.co/papers/2612.37536",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+      "abstract": "👋 Hi everyone! We're the MemoraX AI team. 🧠 What should an AI agent actually remember? Most long-term memory systems rely on general-purpose LLMs to write memories through prompting. We explore a different approach: training dedicated models to learn what to remember and how to organize it. We're excited to introduce MemoraX W1 , a family of dedicated memory writers built on Qwen3.5-9B. 🔥 Key highlights Learning to remember — Two-stage training with SFT and reinforcement learning, directly optimizing downstream QA quality and memory efficiency. Strong performance — Our Quality and Efficient Writers collectively achieve the highest scores across all 8 public benchmarks among the systems evaluated. 52.1% fewer memory tokens — Efficient Writer reduces serialized memory tokens compared with Quality Writer, with a 3.13-point decrease in mean offline QA across three internal evaluation sets. Two modes, one model — We also explore switching between quality and efficiency through system prompts in a single dense model. 🔗 Explore more Interactive Technical Report Project Website 💬 We'd love to hear your thoughts! Should memory writing become a specialized capability for long-term AI agents? How do you balance memory quality and storage efficiency in your own systems?",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37536",
+      "pdf_url": "https://arxiv.org/pdf/2612.37536",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37536",
+      "scraped_at": "2026-12-24T13:00:42.968634"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "paper_url": "https://huggingface.co/papers/2612.37079",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37079",
+      "pdf_url": "https://arxiv.org/pdf/2612.37079",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ky-ji/OneFlow"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37079",
+      "scraped_at": "2026-12-24T13:00:44.683652"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "paper_url": "https://huggingface.co/papers/2612.32044",
+    "authors": [],
+    "stars": "3",
+    "details": {
+      "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+      "abstract": "We put the example from the video in AMAP-ML/DiGPro . It runs on a CPU, so you can try it without downloading a model or dataset. After setup , run python -m examples.gradient_projection . Watch what happens to [1, 1] . After two gradients pointing right, DiGPro cuts just the horizontal component in half, giving [0.5, 1] . The example then switches tasks and tries the same gradient again. This time it stays [1, 1] because DiGPro starts each task with an empty history. If you’re fine-tuning with LoRA, the projection step goes between loss.backward() and optimizer.step() . We’d be curious to hear how it works on your task sequence.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32044",
+      "pdf_url": "https://arxiv.org/pdf/2612.32044",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/AMAP-ML/DiGPro",
+        "https://github.com/AMAP-ML/DiGPro#try-the-core-algorithm"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32044",
+      "scraped_at": "2026-12-24T13:00:46.292754"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.39625",
+    "authors": [],
+    "stars": "27",
+    "details": {
+      "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+      "abstract": "🛡️ Why Agent-Venus? Stronger agents aren’t automatically safer, and safety alignment often comes with a “safety tax” of over-refusal and capability drops. We think compact agents should advance capability and intrinsic safety together—completing long-horizon work reliably while respecting risk and authorization boundaries. 🧠 What it is Meet Agent-Venus , our open-weight family of intrinsically safe MoE agents— Agent-Venus-125BA6B (6B active) and Agent-Venus-35BA3B (3B active)—with a 256K multimodal context. Both combine foundational safety with paired task capability and execution safety across four core domains: Tool Use & Skill Following Terminal & File Operations Browser Use & Web Search Computer Use 🎯 How we build it Tri-engine self-improvement: Turns recurring failures and costly successes into evolving environments, better execution harnesses, and process-audited supervision. Shared-environment safety: Uses counterfactual controls over intent, evidence, and permission on the exact same executable environments to teach calibrated safety boundaries. Three-stage post-training: Consolidates capability and safety via early safety exposure, turn-level loss masking, and compact safety annealing. 📈 Key results Capability (20 benchmarks): Agent-Venus-125BA6B beats all evaluated baselines on 18/20 tasks with 6B active parameters—surpassing 552B DeepSeek-V4.1-Flash-1017 overall. With 3B active parameters, Agent-Venus-35BA3B also outperforms 320B GLM-5.3-Flash and 220B Hy4-Flash on average. Efficiency (16 matched-harness tasks): Agent-Venus-125BA6B improves accuracy on every task vs. its backbone while cutting generated tokens on 12/16 benchmarks (by up to 61.7% ). Safety: Both models lead all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate ( 85.6 & 81.6 ) while preserving high task utility, and top all evaluated open-weight models on our locally reproduced AA Safety Index v1. Try it with your own agent 👇 Paper GitHub Models",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39625",
+      "pdf_url": "https://arxiv.org/pdf/2612.39625",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/inclusionAI/Agent-Venus"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39625",
+      "scraped_at": "2026-12-24T13:00:47.933394"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "paper_url": "https://huggingface.co/papers/2612.39766",
+    "authors": [],
+    "stars": "1.19k",
+    "details": {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "abstract": "WebsiteBench evaluates whether AI agents can reverse-engineer and rebuild live, black-box full-stack websites through browser exploration alone. Benchmark: 70 expert-built websites across 9 categories, 46,916 hidden tests : Request (T1: 2,841), Browser workflows + 9,792 SSIM >= 0.99 checkpoints (T2: 39,765), System/restart (T3: 4,310). Results (8 frontier models): 7.3% (Qwen3.8-Max) to 26.1% (Claude Opus 5.5) overall. Open-source models (GLM-5.3-Flash 14.7%, DeepSeek-V4.1-Flash 13.5%) reach >50% of top score at <$5/task. T1 vs. T2 gap: Claude Opus 5.5 passes 71.2% of HTTP requests (T1) but only 21.8% of interactive browser workflows (T2), a 49.4 pp drop. Failure modes: 61.5% of failed Browser tests were never completed during exploration; 89.7% of explored stateful workflows still fail in submitted code; 6/8 models stop below the 5h median despite a 16h budget. Human traces (18 sites, Grok 4.6): Mean score rises 2.8% -> 9.8% (+7.0 pp), showing exploration helps while stateful implementation remains the main bottleneck. 🌐 Project & Leaderboard · 📄 Paper · 💻 Code · 🤗 Dataset · ⚓ Harbor Hub",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39766",
+      "pdf_url": "https://arxiv.org/pdf/2612.39766",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/TIGER-AI-Lab/WebsiteBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39766",
+      "scraped_at": "2026-12-24T13:00:49.572176"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+    "paper_url": "https://huggingface.co/papers/2612.34004",
+    "authors": [],
+    "stars": "22",
+    "details": {
+      "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+      "abstract": "EmbodiGrade benchmarks embodied generalization from isolated lab skills to real-world work. • 568 laboratory tasks and 50 real-world work tasks, spanning 45 actions and 416 objects. • 10 controlled generalization dimensions across three evaluation tracks — Few-Shot, Zero-Shot, and In-Context Learning (ICL). • 21 models evaluated across task success, safety, execution quality, and efficiency. • A new open-loop metric, Inertia-Weighted Displacement Error (IWDE), achieves a Pearson correlation of 0.90 or higher with closed-loop model rankings on both simulation and real-robot datasets. • Findings — Unseen object positions and actions pose the greatest generalization challenges, while real-world work tasks remain difficult for VLM agents to complete safely and efficiently. Before embodied AI gets to work, give it a GRADE! 🏆 Leaderboard: https://meituan-longcat.github.io/EmbodiGrade/leaderboard.html 🤗 Dataset: https://huggingface.co/datasets/meituan-longcat/EmbodiGrade",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34004",
+      "pdf_url": "https://arxiv.org/pdf/2612.34004",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/meituan-longcat/EmbodiGrade"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34004",
+      "scraped_at": "2026-12-24T13:00:51.261756"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.37032",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+      "abstract": "Can we predict touch from first-person video? 🤗 Touch-AoE introduces the Ego Hand Interface (EHI). Our model, FeelFormer, jointly predicts 3D hand pose, vectors to the nearest object surface (SIF), contact, and relative tactile response. We used it to annotate 2,000 hours of video. We're releasing inference code, pretrained weights, 100 hours of pseudo-labels, and Touch-AoE GT, a 24-hour ground-truth benchmark with motion capture and tactile glove measurements.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37032",
+      "pdf_url": "https://arxiv.org/pdf/2612.37032",
+      "github_links": [
+        "https://github.com/ant-research/Touch-AoE",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37032",
+      "scraped_at": "2026-12-24T13:00:52.967105"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "paper_url": "https://huggingface.co/papers/2612.38306",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+      "abstract": "One hand holds. The other looks. With WorldRUA, an off-the-shelf LLM can operate a robot zero-shot: the robot looks where it needs to and rehearses every move in its own world model before making it. RoboTwin 2.0 (50 tasks, 500 episodes): 90.6% success vs 74.0% for OpenRUA with the same LLM (Opus 5.5), in 60% less time per episode LIBERO-PRO (LIBERO-10 position swap): 82.0% success vs 63.6%, with 78% fewer environment steps Real robot: 67% success with the same harness on a two-armed robot, zero-shot Code: https://github.com/WURO-AI/WorldRUA · Task videos: https://wuro-ai.github.io/WorldRUA/",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38306",
+      "pdf_url": "https://arxiv.org/pdf/2612.38306",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/WURO-AI/WorldRUA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38306",
+      "scraped_at": "2026-12-24T13:00:54.573976"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+    "paper_url": "https://huggingface.co/papers/2612.34691",
+    "authors": [],
+    "stars": "18",
+    "details": {
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "abstract": "Hi everyone! Sharing LiveGeneBench , a benchmark and 40 GB pre-2022 multiomics research environment testing whether AI agents can rediscover 2022–2026 human disease genes and functional variants and verify their biological mechanisms with code. Across 16 agent systems and 71 tasks, even the top system passes only 53.8%. Project & Leaderboard: https://shuqilu.github.io/LiveGeneBench/ GitHub: https://github.com/ShuqiLu/LiveGeneBench Dataset: https://huggingface.co/datasets/shuqi/LiveGeneBench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.34691",
+      "pdf_url": "https://arxiv.org/pdf/2612.34691",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ShuqiLu/LiveGeneBench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.34691",
+      "scraped_at": "2026-12-24T13:00:56.235119"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+    "paper_url": "https://huggingface.co/papers/2612.36232",
+    "authors": [],
+    "stars": "135",
+    "details": {
+      "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+      "abstract": "1/4｜Announcement 📄 The Confucius4-T3PO technical report is out! We have already open-sourced the model. Now see how we built it: a text-to-text LLM for simultaneous translation between Chinese and English, trained to advance the quality–latency Pareto frontier in simultaneous translation. https://arxiv.org/abs/2612.36232 2/4｜Data Construction How do you teach an LLM when to wait and when to translate? Step 1: SIBS. The target model translates candidate segmentations itself, and beam search scores them by full-text translation quality. No annotated human interpretation data needed. 3/4｜Reinforcement Learning Step 2: FAT-GRPO. 🔀 Splits or merges segment boundaries to explore earlier or later commitment ⚖️ Ranks trajectories by quality-aware Pareto dominance, not just one weighted score 🛡️ Discourages low-latency shortcuts that sacrifice quality 4/4｜Results & Links On ACL 60/60 En→Zh (text input): • 86.95 COMET at 4.50 source words per segment • 85.65 at 2.82 in low-latency mode • EAST-8B’s lowest-latency setting: 85.48 at 10.29 Code & model: https://github.com/netease-youdao/Confucius4-T3PO",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36232",
+      "pdf_url": "https://arxiv.org/pdf/2612.36232",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/netease-youdao/Confucius4-T3PO"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36232",
+      "scraped_at": "2026-12-24T13:00:57.843257"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+    "paper_url": "https://huggingface.co/papers/2612.39200",
+    "authors": [
+      "Qisheng Su",
+      "Yiran Zhu",
+      "Zhiming Zhang",
+      "Lxinyyy",
+      "CostaliyA"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "abstract": "We introduce See2Work , a benchmark of 120 realistic visual working tasks across 9 occupational domains and 24 scenarios. It evaluates agents' ability to transform image and video observations into professional judgments and usable deliverables. Across 9 model-harness configurations, rubric pass rates range from 46.3% to 68.9%, while only 2.5% to 11.7% of tasks satisfy every criterion, revealing a substantial gap between partial fulfillment and complete professional work. Paper: https://arxiv.org/abs/2612.39200 Project Page: https://see2work.github.io/ GitHub: https://github.com/CostaliyA/See2Work Dataset: https://huggingface.co/datasets/CostaliyA/See2Work",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39200",
+      "pdf_url": "https://arxiv.org/pdf/2612.39200",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/CostaliyA/See2Work"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39200",
+      "scraped_at": "2026-12-24T13:00:59.425452"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+    "paper_url": "https://huggingface.co/papers/2612.38455",
+    "authors": [],
+    "stars": "186",
+    "details": {
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "abstract": "ZPressor++, a pose-free and query-agnostic view compression framework applicable to both explicit 3DGS and latent NVS.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38455",
+      "pdf_url": "https://arxiv.org/pdf/2612.38455",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ziplab/ZPressor"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38455",
+      "scraped_at": "2026-12-24T13:01:01.072650"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+    "paper_url": "https://huggingface.co/papers/2612.38446",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "abstract": "How many tokens does a robot need to generate to decide its next move? With JevBot, the answer is zero. 🤖 Introducing JevBot, an embodied decision model that rethinks how vision-language models operate robots. By answering eight multiple-choice questions in a single forward pass, JevBot eliminates the need for lengthy reasoning chains, achieving a 165× speedup over PEAR (low reasoning) at just 0.331 seconds per round, while reaching 59.1% success on RLBench-18. Through robot-use reinforcement learning and digital twin adaptation, JevBot also achieves 83.3% success across 120 real-world trials without any real-robot training data. A step toward faster, more efficient, and practical embodied intelligence. 🌐 Project Page: https://aigeeksgroup.github.io/JevBot/ 💻 GitHub: https://github.com/AIGeeksGroup/JevBot",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38446",
+      "pdf_url": "https://arxiv.org/pdf/2612.38446",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/AIGeeksGroup/JevBot"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38446",
+      "scraped_at": "2026-12-24T13:01:02.745765"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+    "paper_url": "https://huggingface.co/papers/2612.38500",
+    "authors": [],
+    "stars": "2",
+    "details": {
+      "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+      "abstract": "Our new method for training a streaming omni-modal interaction model using pure text!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38500",
+      "pdf_url": "https://arxiv.org/pdf/2612.38500",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/HarlandZZC/Imagining"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38500",
+      "scraped_at": "2026-12-24T13:01:04.371083"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+    "paper_url": "https://huggingface.co/papers/2612.38982",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+      "abstract": "Honestly this project started from a weird observation. Higher effective rank and better linear probes don't mean better control in visual world models, and sometimes it's literally the opposite! So we ditched the usual state first setup and built SunyaWM to train states and actions together in one flow model. It bridges current and goal images to plan, checks its own plans by rolling forward, and hits 90.8% avg success across 7 settings with zero horizon hints (next best is 85.1%) in a way more  compact latent space! Also yes, we borrowed a bit from Nāgārjuna to frame it. Kinda wild how well it fits! Code: https://github.com/Thrillcrazyer/BuddhaWM Weights: https://huggingface.co/Thrillcrazyer/SunyaWM Page: https://thrillcrazyer.github.io/BuddhaWM",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38982",
+      "pdf_url": "https://arxiv.org/pdf/2612.38982",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Thrillcrazyer/SunyaWM",
+        "https://github.com/Thrillcrazyer/BuddhaWM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38982",
+      "scraped_at": "2026-12-24T13:01:06.027755"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+    "paper_url": "https://huggingface.co/papers/2612.38570",
+    "authors": [
+      "Haiyan Yin",
+      "Jie-Jing Shao",
+      "Yuyang Li",
+      "haorentang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "abstract": "Most LLM agents reread their memories as context. MemAP runs them instead: accumulated experience configures executable programs that decide which actions are admissible and how much each one is worth. On WebArena, MemAP reaches 61.9% success with GPT-4o and 68.7% with GPT-5. It also reaches twice A-MEM's Hit@5 at the largest memory size we tested. Accepted at ICLR 2027. The GitHub repo currently has the framework skeleton. Feedback is welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38570",
+      "pdf_url": "https://arxiv.org/pdf/2612.38570",
+      "github_links": [
+        "https://github.com/MemoryAsProgram/MemAP-code",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38570",
+      "scraped_at": "2026-12-24T13:01:07.612009"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+    "paper_url": "https://huggingface.co/papers/2612.39604",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "abstract": "Most video editors modify pixels or latents directly, which makes viewpoint changes, rigid-body physics, and coupled multi-instruction edits difficult to control or debug. Instead, we lift a source video into an executable 3D Blender scene program and let a general LLM coding agent perform edits in Python. How it works (two-loop workflow): Executable Scene Lifting: Convert the source video into a reusable 3D scene program plus its first frame. Inner Loop (fast, code-only): The coding agent inspects the reconstruction, repairs geometry errors, writes Python code to edit 3D layout/camera/physics, previews white-model renders, and edits the first frame only when appearance or viewpoint changes. Outer Loop (visual verification): A structure-conditioned video renderer synthesizes the edited clip, and the agent compares Src vs. Out grids to accept or fix mistakes (averaging only 1.11 renders/video and ~$0.18 LLM cost per video). Key results (ranking #1 among general-purpose editors across all 4 benchmarks): IVEBench-Short: 76.9 Total (+5.4 over I2VT-14B; +10.1 on Instruction Compliance) CoVEBench (multi-instruction): 2.00 Avg. Rank, 83.9 UAS (+21.9 over same-backbone MiniMax H3), staying stable even with 6–9 simultaneous edits ThinkV2V-Bench (implicit reasoning): 3.17 Overall (+0.56 over ThinkV2V) PCVE-RigidBench (physics): +0.439 PES (all other general editors are negative), cutting trajectory error by >50% to 67.92 px and achieving the lowest FVD ( 184.52 ) Beyond benchmarks, the same 3D-program interface directly supports Embodied AI data synthesis (paired Exo/Ego humanoid robot demos from a single human video) and multi-camera film post-production . Project Page (interactive 3D white-model sliders & videos): https://nagara214.github.io/video-editing-as-coding/ Paper: https://arxiv.org/abs/2612.39604 Happy to answer any questions or discuss ideas!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39604",
+      "pdf_url": "https://arxiv.org/pdf/2612.39604",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39604",
+      "scraped_at": "2026-12-24T13:01:09.244285"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+    "paper_url": "https://huggingface.co/papers/2612.38896",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+      "abstract": "🤔 Deployed LLM agents collect a lot of trajectories. How can we turn them into a data flywheel that improves the model? Even better, can we do this without recreating the environment or relying on expensive RL? 💡 Introducing CDUP. We study context distillation (a.k.a. hint or privileged information distillation) in this environment-free setting and find that its gains are often limited. The key to making it work better is simple: identify the bottleneck that keeps the agent from finishing its tasks, then train more from there. 🌐 Project page: https://timxsy.com/cdup",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38896",
+      "pdf_url": "https://arxiv.org/pdf/2612.38896",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/tim-siu/cdup"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38896",
+      "scraped_at": "2026-12-24T13:01:10.987039"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+    "paper_url": "https://huggingface.co/papers/2612.38632",
+    "authors": [],
+    "stars": "75",
+    "details": {
+      "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+      "abstract": "Memor is a visual encoder that turns images into a shared set of Memory Tokens, whether it sees all views at once or receives them as a stream. Lightweight decoders use cross-attention to read from the same tokens: they reconstruct scenes in 3D, tracks points in 4D, synthesize novel views, ground language in 3D, and plan paths to navigation goals. To extend Memor to a new task, keep the encoder frozen and train only a lightweight decoder on top.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38632",
+      "pdf_url": "https://arxiv.org/pdf/2612.38632",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/facebookresearch/memor"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38632",
+      "scraped_at": "2026-12-24T13:01:12.617867"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+    "paper_url": "https://huggingface.co/papers/2612.20083",
+    "authors": [
+      "Cho-Jui Hsieh",
+      "Tong Xie",
+      "Sohyun An"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+      "abstract": "For general-purpose robotic agents, perception should be an active process rather than a passive input. In this work, we investigate how MLLMs can actively acquire visual information during robotic manipulation. By leveraging 3D scene reconstruction from RGB-D observations, agents can obtain novel views on demand without physically repositioning cameras or requiring access to the ground-truth environment state. Active perception more than doubles manipulation success on RoboLab (22.4% → 56.5%), while reconstruction-based novel view generation achieves 49.4%, all without additional policy training. Beyond performance gains, we examine when and why agents seek additional observations, how they utilize newly acquired visual information, and where their capabilities still fall short.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.20083",
+      "pdf_url": "https://arxiv.org/pdf/2612.20083",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.20083",
+      "scraped_at": "2026-12-24T13:01:14.217578"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+    "paper_url": "https://huggingface.co/papers/2612.39464",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "abstract": "TL;DR: Method. SegScale adapts Qwen3.5-9B to segment medical images by generating boundary coordinates directly as text through next-token prediction, without a dedicated mask decoder. Dataset. Our study spans 270 datasets across 12 imaging modalities , with 3.62 million images and 16.15 million annotations for training and 774,619 image–target pairs for evaluation. Results. Scaling model size and training data consistently improves segmentation accuracy, with reinforcement learning adding 5.54 Dice points on the public benchmark. SegScale ranks first across all three benchmarks, outperforming the strongest baseline by 22.55 Dice points on 24 unseen datasets. Paper: https://arxiv.org/abs/2612.39464 Code: https://github.com/script-Yang/SegScale Dataset: All 270 dataset sources (Appendix A) Model: https://huggingface.co/yscript/SegScale",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39464",
+      "pdf_url": "https://arxiv.org/pdf/2612.39464",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/script-Yang/SegScale"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39464",
+      "scraped_at": "2026-12-24T13:01:15.791875"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Roll-JEPA: Compressing the World Without Losing Control",
+    "paper_url": "https://huggingface.co/papers/2612.37438",
+    "authors": [],
+    "stars": "604",
+    "details": {
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37438",
+      "pdf_url": "https://arxiv.org/pdf/2612.37438",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/teee000/Roll-JEPA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37438",
+      "scraped_at": "2026-12-24T13:01:17.434553"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Gated and Higher-Rank Delta Learning",
+    "paper_url": "https://huggingface.co/papers/2612.38228",
+    "authors": [
+      "Hossein Valavi",
+      "Jianyi Zhang",
+      "Shuzhen Li",
+      "Steve Ta",
+      "yifAI"
+    ],
+    "stars": "8",
+    "details": {
+      "title": "Gated and Higher-Rank Delta Learning",
+      "abstract": "Gated and Higher-Rank Delta Learning",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38228",
+      "pdf_url": "https://arxiv.org/pdf/2612.38228",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/nanogptpro/nanogptpro"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38228",
+      "scraped_at": "2026-12-24T13:01:19.058742"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+    "paper_url": "https://huggingface.co/papers/2612.29884",
+    "authors": [
+      "Gangyi Luo",
+      "chaoyihuang"
+    ],
+    "stars": "26",
+    "details": {
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "abstract": "Hi! Author of Sandswap here. Instead of paying a 500+ ms suspend/pause/snapshot/resume microVM tax on every agent tool call, Sandswap decouples compute from disk via stateless tinyVM((minimal guest kernel + PID 1 warden) pooling + dynamic rootfs(SandFS) swapping with 4-layer hardware isolation. • ~1.37 ms avg sandbox overhead per tool call (8.2 ms total across a 7-turn Claude Code session) • down to 1 ms idle reclamation to release tinyVM to pool Open-source code & benchmarks: https://github.com/ChaoyiHuang/sandswap For longer tasks, Sandswap also supports running background tasks for whatever duration is needed alongside synchronous tool calls. Feedback and questions are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.29884",
+      "pdf_url": "https://arxiv.org/pdf/2612.29884",
+      "github_links": [
+        "https://github.com/ChaoyiHuang/sandswap",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.29884",
+      "scraped_at": "2026-12-24T13:01:20.726582"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "ALBUM: Asset Localization By Unified Matching",
+    "paper_url": "https://huggingface.co/papers/2612.39740",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "ALBUM: Asset Localization By Unified Matching",
+      "abstract": "We introduce ALBUM, a feed-forward model for instancelevel geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instancelevel spatial understanding. The model aggregates multiview visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset’s canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without finetuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7% class-averaged and 48.4% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39740",
+      "pdf_url": "https://arxiv.org/pdf/2612.39740",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Inception3D/ALBUM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39740",
+      "scraped_at": "2026-12-24T13:01:22.324377"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.35478",
+    "authors": [],
+    "stars": "71",
+    "details": {
+      "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+      "abstract": "Meet DMap (ICLR 2027): efficient dense matching and GPU bundle adjustment for any feedforward or looped 3D model, scaling to thousands of images. You wouldn't ask an LLM to do matrix inversion in its thinking tokens. Why burn a large patch-token transformer on sub-pixel alignment and local optimization? 3D foundation models find the basin. Geometric tools finish in pixels. Code, weights, and demo are out. Try it on your data! Happy to answer any questions here! 👁️ Project: https://dmap.observer 📜 Paper: https://arxiv.org/abs/2612.35478 📟 Code: https://github.com/cvg/dmap 🤗 Demo: https://huggingface.co/spaces/J0hnTitor/dmap",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.35478",
+      "pdf_url": "https://arxiv.org/pdf/2612.35478",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/cvg/dmap"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.35478",
+      "scraped_at": "2026-12-24T13:01:23.955699"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+    "paper_url": "https://huggingface.co/papers/2612.32469",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+      "abstract": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32469",
+      "pdf_url": "https://arxiv.org/pdf/2612.32469",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32469",
+      "scraped_at": "2026-12-24T13:01:25.584245"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Meta-Learning Adaptations for Pretrained Language Models",
+    "paper_url": "https://huggingface.co/papers/2612.23287",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Meta-Learning Adaptations for Pretrained Language Models",
+      "abstract": "Can a frozen model learn from experience without fine tuning? Our Experience Updater, a small 7.9M network, rewrites one layer from a handful of examples, and removing the update gives back the original model. With 32 examples it beats prompting on average across 53 public tasks, close to LoRA fine-tuning at the same layer but with no gradient training per task, and it holds up better when some examples are wrong. Happy to answer questions.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.23287",
+      "pdf_url": "https://arxiv.org/pdf/2612.23287",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.23287",
+      "scraped_at": "2026-12-24T13:01:27.218581"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+    "paper_url": "https://huggingface.co/papers/2612.39322",
+    "authors": [
+      "Shuyang Xiang"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "What Attention Attends to in Hyperbolic PDE Operator Learning with PITT",
+      "abstract": "Transformers such as the Physics-Informed Token Transformer (PITT) are increasingly applied to time-dependent PDEs, yet what their attention actually does, or whether it is even used, is rarely tested. Attention maps offer only correlational evidence: a model can achieve comparable accuracy while ignoring attention. We therefore intervene directly on the attention mechanism of a lightweight grid-token variant of PITT on inviscid Burgers and variable-coefficient linear advection, testing whether it performs characteristic backtracking, that is, attending upstream along the characteristic line. On multi-jump Burgers, blocking attention to the characteristic key set raises the $L_1$ error $57$--$263\\times$ more than blocking a mass-matched control, and the attended offset correlates with the backtracking displacement (Spearman $\\rho=+0.608\\pm0.091$ over three seeds). Tracking is however bounded: on single Riemann problems it is partial, with causal dependence but contracted offset magnitude. On single Riemann problems we rule out a diagnostic artifact, but the residual contraction remains unattributed. On variable-coefficient advection it is strong at large gaps but reverses sign at short gaps; under the pre-registered criterion the overall verdict is negative. Moreover, attention does not reduce error relative to a parameter-matched convolution: the learned model nearly matches the convolution control in $L_1$ on Burgers. The contribution is given as a causal, scenario- and gap-bounded account of characteristic-line backtracking rather than an accuracy gain.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39322",
+      "pdf_url": "https://arxiv.org/pdf/2612.39322",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39322",
+      "scraped_at": "2026-12-24T13:01:28.768384"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "The Geometry of Action-Induced Change in World Models",
+    "paper_url": "https://huggingface.co/papers/2612.39633",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "abstract": "Does a high-dimensional world require high-dimensional dynamics? We introduce L²WM , a world model that exploits locally low-rank, state-dependent dynamics, achieving 93.3% planning success and 9.66× faster planning than LeWM across four visual control tasks. Project & Live Lab: https://yupuyao.github.io/l2wm.github.io/ Code: https://github.com/yupuyao/l2wm Weights: https://huggingface.co/collections/greycat111/l2wm Paper: https://arxiv.org/abs/2612.39633",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39633",
+      "pdf_url": "https://arxiv.org/pdf/2612.39633",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/yupuyao/l2wm"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39633",
+      "scraped_at": "2026-12-24T13:01:30.334613"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "paper_url": "https://huggingface.co/papers/2612.36801",
+    "authors": [
+      "Dietmar Jannach",
+      "Francesco Zanichelli",
+      "frastefra"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+      "abstract": "🚀 We are excited to introduce B2B-Parts-Rec , the first publicly available large-scale dataset of real-world Business-to-Business (B2B) industrial procurement transactions! While recommender systems research has traditionally focused on B2C scenarios, industrial B2B recommendation remains largely unexplored due to the scarcity of public datasets. Our work provides: Over 285,000 real-world order lines collected across six years. Rich industrial contextual information, including machine compatibility. An analysis of purchasing behavior, seasonality, and repeat purchases. A reproducible evaluation framework for sequential recommendation. FASER, a hybrid re-ranking approach demonstrating the potential of B2B-specific contextual features. This work is a collaboration between researchers at the University of Parma and the University of Klagenfurt and has been accepted at KDD 2027, Datasets and Benchmarks Track . 🤗 Hugging Face Dataset 💻 GitHub Repository 📊 Zenodo Dataset We hope this resource will encourage further research on industrial recommender systems and help bridge the gap between academic research and real-world B2B applications. Feedback, questions, and collaborations are very welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.36801",
+      "pdf_url": "https://arxiv.org/pdf/2612.36801",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Infraste03/B2B-Parts-Rec"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.36801",
+      "scraped_at": "2026-12-24T13:01:31.934453"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+    "paper_url": "https://huggingface.co/papers/2612.37769",
+    "authors": [
+      "Nikita Vasyukhin",
+      "Kirill Klem",
+      "Andrei Shelopugin"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer",
+      "abstract": "Players as individual agents: pre-tournament descriptors improve action and receiver forecasts in soccer, on World Cup 2022 tracking.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37769",
+      "pdf_url": "https://arxiv.org/pdf/2612.37769",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/andreyshelopugin/WhoIsOnThePitch"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37769",
+      "scraped_at": "2026-12-24T13:01:33.556258"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+    "paper_url": "https://huggingface.co/papers/2612.39004",
+    "authors": [
+      "Hicham El Kaissi"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+      "abstract": "Economics and financial ontology that uses epistemic guardials to reason and build KGs.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39004",
+      "pdf_url": "https://arxiv.org/pdf/2612.39004",
+      "github_links": [
+        "https://github.com/hichamelkaissi/effo",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39004",
+      "scraped_at": "2026-12-24T13:01:35.128180"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+    "paper_url": "https://huggingface.co/papers/2612.33904",
+    "authors": [],
+    "stars": "5",
+    "details": {
+      "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+      "abstract": "TL;DR: Does accurate 2D mask rendering guarantee complete 3D instance segmentation? We introduce GAIN-GS, a geometry-anchored framework that reformulates 3D instance segmentation for Gaussian Splatting as a direct, in-scene Gaussian classification problem. By leveraging geometric correspondences and cross-view identity alignment, GAIN-GS assigns consistent instance identities even to occluded, partially visible, and interior Gaussians. On Replica, GAIN-GS achieves 96.1% Gaussian-level accuracy, 82.5% mIoU, and 77.0 PQ, improving both 3D volumetric completeness and conventional segmentation performance.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.33904",
+      "pdf_url": "https://arxiv.org/pdf/2612.33904",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/SaintExup3ry/GAIN-GS"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.33904",
+      "scraped_at": "2026-12-24T13:01:36.755009"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+    "paper_url": "https://huggingface.co/papers/2612.39690",
+    "authors": [
+      "Leszek Sliwko"
+    ],
+    "stars": "13",
+    "details": {
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "abstract": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master's handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four projects; 1,409 of the 1,498 tasks in the ledger were done at the time of the snapshot. Between two recorded periods, the average context per request of the main sessions fell from about 380k to 185k tokens. With the routine functions automated, a single master session coordinated several projects side by side. In recorded lookups, the index returned 19% less text than the first step of the agents' own text search for documentation and 61% less for code. A separate reviewer agent reported 331 candidate faults and missing tests in the first rounds of 21 review jobs, before release; in a blind trial, single reviews found more than one joint review.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39690",
+      "pdf_url": "https://arxiv.org/pdf/2612.39690",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/lsliwko/session-master-kit"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39690",
+      "scraped_at": "2026-12-24T13:01:38.411055"
+    },
+    "scraped_date": "2026-12-24"
+  },
+  {
+    "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+    "paper_url": "https://huggingface.co/papers/2612.39286",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "abstract": "Hi, author here. Polyp segmentation models are trained on still images, but in the clinic they have to run on video, where the camera moves and frames blur. MEPVA turns one annotated image into a short pseudo-video whose motion is known exactly, and trains on that. It needs no video labels and no optical flow, and the model you deploy is still an ordinary single-frame segmenter with no extra inference cost. Accepted at BMVC 2026. Code and weights are open, and you can run the demo on your own image. Questions and feedback are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.39286",
+      "pdf_url": "https://arxiv.org/pdf/2612.39286",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ReaganWu/MEPVA"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.39286",
+      "scraped_at": "2026-12-24T13:01:40.015373"
+    },
+    "scraped_date": "2026-12-24"
   }
 ]
