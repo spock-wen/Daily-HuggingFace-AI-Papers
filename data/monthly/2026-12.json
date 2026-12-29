@@ -27390,5 +27390,548 @@
       "scraped_at": "2026-12-28T15:16:01.034785"
     },
     "scraped_date": "2026-12-28"
+  },
+  {
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "paper_url": "https://huggingface.co/papers/2612.44721",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44721",
+      "pdf_url": "https://arxiv.org/pdf/2612.44721",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/inclusionAI/LLaDA3.0-Live"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44721",
+      "scraped_at": "2026-12-29T14:19:43.200553"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.45387",
+    "authors": [],
+    "stars": "1",
+    "details": {
+      "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+      "abstract": "How can several robots work as a team without giving up the policies already trained for each one? 🤝 🧠 Look ahead together: one shared Brain sees every robot's view and learns to predict the team's future 3D scene. 🤖 Act locally: each robot keeps its own policy and acts from its own view, guided by the Brain. 📈 In simulation, adding the Brain to the same pretrained policies raises average success from 62.0% to 86.8% on six RoboFactory tasks, and from 55.0% to 73.5% on four bimanual RoboTwin 2.0 tasks. 🤗 Models and data are on Hugging Face. Questions and feedback are welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.45387",
+      "pdf_url": "https://arxiv.org/pdf/2612.45387",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.45387",
+      "scraped_at": "2026-12-29T14:19:44.851382"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "paper_url": "https://huggingface.co/papers/2612.42213",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "abstract": "TerraWeld transforms sparse, inconsistent generated panoramas into persistent, explorable 3D Gaussian worlds by first establishing coherent geometry and then progressively integrating diffusion-restored visual details one location at a time.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42213",
+      "pdf_url": "https://arxiv.org/pdf/2612.42213",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42213",
+      "scraped_at": "2026-12-29T14:19:46.535668"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+    "paper_url": "https://huggingface.co/papers/2612.42665",
+    "authors": [],
+    "stars": "8",
+    "details": {
+      "title": "FileMem: Remembering Personal Files at the Right Level of Detail",
+      "abstract": "",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42665",
+      "pdf_url": "https://arxiv.org/pdf/2612.42665",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/synvo-ai/FileMem"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42665",
+      "scraped_at": "2026-12-29T14:19:48.175834"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+    "paper_url": "https://huggingface.co/papers/2612.41976",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "abstract": null,
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41976",
+      "pdf_url": "https://arxiv.org/pdf/2612.41976",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41976",
+      "scraped_at": "2026-12-29T14:19:49.753324"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+    "paper_url": "https://huggingface.co/papers/2612.44332",
+    "authors": [
+      "Tao Wu",
+      "Yin Zhang",
+      "Xianpan Zhou"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "abstract": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration Can frontier coding agents port production CUDA/Triton kernels to Huawei Ascend 910B3 NPUs — and keep optimizing them past an NVIDIA H100 SXM5? Paper https://arxiv.org/pdf/2612.44332 Project Page & Trajectory https://tinytigerpan.github.io/c2a-kernel-bench-web Code & Harbor suite https://github.com/TinyTigerPan/C2A-Kernel-Bench Introducing C2A-Kernel-Bench: 115 real-world operators (65 OSS repos · 5 domains · 1× & 4× HCCS) × 10 frontier models = 1,150 physical NPU trajectories under fixed 20–120 min wall-clock budgets. A correctness-first Ascend C port runs at just 4.8% of H100 SXM5 speed. After continuous kernel evolution, GPT-6.3 Astra reaches 1.154× vs H100 (55/108 tasks faster) — and 2.05× on 4-NPU L5 vs 4×H100 NVLink. Key findings 🧵👇 1/ Correctness is only the starting line. All top-4 agents hit 91–97% Pass@1 (Gemini Neon 97.4%, GPT-6.3 Astra 93.9%, GPT-6.2 Sol 93.0%, Gemini Helium 91.3%) — yet their Normalized Speed Scores diverge sharply: GPT-6.3 Astra: 91.9 Gemini Neon: 72.1 Gemini Helium: 60.1 GPT-6.2 Sol: 54.9 Top agents reach first pass in just 10–23% median budget, then achieve 2.41×–4.05× geomean speedup over their initial valid kernel. 2/ What actually separates strong migration agents? Tight, profile-guided edits: Head-to-head on 105 mutual tasks, Astra is 1.41× faster than Neon (89 wins vs 13) while emitting 3.56× fewer output tokens & shorter code (546 vs 1,182 lines), running 43.1 vs 9.7 dev evals/task. Da Vinci mastery: Top models adopt Cube+CrossCore sync (27–32%) and L5 custom HCCS IPC (Astra 93%, Neon 80%, Helium 71% vs Sol 13% → Sol is the only top-4 below 4×H100 parity). Hidden-edge robustness: Post-dev blind-verify failure is 2.6–7.9% for the top 4 vs 25.6–55.6% for mid/lower-tier models. 65× cost span on the Pareto frontier: DeepSeek V4.1 Flash ($41) to GPT-6.3 Astra ($2,639), with 97–99% prompt-cache hit rates.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44332",
+      "pdf_url": "https://arxiv.org/pdf/2612.44332",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/TinyTigerPan/C2A-Kernel-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44332",
+      "scraped_at": "2026-12-29T14:19:51.488049"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+    "paper_url": "https://huggingface.co/papers/2612.44940",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "abstract": "Hi HF! 👋 Author here. Can image models animate on cue? We introduce GIFGen-Bench , the first benchmark for GIF generation with image models. Across 16 models, we find that great frames don't guarantee great animations. We also propose GIFGen , a training-free agentic workflow that improves all 10 tested models (+8.1 points on average, +11.4 for open-weight models). 🤗 Benchmark | 💻 GitHub Feedback is welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44940",
+      "pdf_url": "https://arxiv.org/pdf/2612.44940",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Met4physics/GIFGen"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44940",
+      "scraped_at": "2026-12-29T14:19:53.139869"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "paper_url": "https://huggingface.co/papers/2612.27445",
+    "authors": [],
+    "stars": "11",
+    "details": {
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "abstract": "TL;DR: Generalist robot policies break under distribution shift: when objects move or the scene changes, they keep producing the actions they learned in the training scenes. ContrastFlow fixes this at test time, with no additional training and no auxiliary models. The problem. The policy already looks at the right place: its text-to-vision attention localizes the action-relevant regions even in the shifted scene. Its actions, however, remain under-conditioned on those regions and drift back toward the training distribution. How ContrastFlow solves it. We mask the visual tokens the policy attends to, which gives a negative reference from the policy itself: what it would do without seeing those regions. During flow integration we amplify the contrast between the velocity predictions with and without those tokens, which pushes the action toward what the current observation shows.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.27445",
+      "pdf_url": "https://arxiv.org/pdf/2612.27445",
+      "github_links": [
+        "https://github.com/dwipddalal/ContrastFlow",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.27445",
+      "scraped_at": "2026-12-29T14:19:54.778128"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "paper_url": "https://huggingface.co/papers/2612.41890",
+    "authors": [],
+    "stars": "6",
+    "details": {
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "abstract": "Chronicle and WavAgentBench provide a unified data, post-training, and evaluation framework for real-time dual-brain voice agents. WavAgentBench includes 1,007 live sandbox instances across code and generalist domains. The framework, benchmark, data, and model weights are open-sourced.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.41890",
+      "pdf_url": "https://arxiv.org/pdf/2612.41890",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/NARUTO-2024/Chronicle"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.41890",
+      "scraped_at": "2026-12-29T14:19:56.514662"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Decision Assistants",
+    "paper_url": "https://huggingface.co/papers/2612.37771",
+    "authors": [],
+    "stars": "14",
+    "details": {
+      "title": "Decision Assistants",
+      "abstract": "Superintelligence should help us make better decisions, not just execute them faster. So we trained LLMs to predict the real-world consequences of our actions, rewarding predictions based on how accurately another LLM could use them to forecast actual outcomes. Our post-trained Inkling 2 Small outperforms Claude Opus 5.5 and Gemini 4 Neon on consequence forecasting at over 50x lower inference cost.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.37771",
+      "pdf_url": "https://arxiv.org/pdf/2612.37771",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/shash42/decision-assistants"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.37771",
+      "scraped_at": "2026-12-29T14:19:58.164222"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+    "paper_url": "https://huggingface.co/papers/2612.44391",
+    "authors": [],
+    "stars": "9",
+    "details": {
+      "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+      "abstract": "🧬 Have large DNA models really learned to read the “repetitive dark regions” of the human genome? We evaluated 6 leading DNA language models and 9 general-purpose reasoning models. Together with Beihang University, Peking Union Medical College, Tsinghua University, Peking University, SpeedAI, Air Force Medical University, and other institutions, we have released Codar-DNA-Bench, a systematic evaluation of how well DNA language models can actually resolve homologous and repetitive regions of the human genome. Here is a particularly interesting set of results. When confronted with highly similar multi-copy homologous regions and tandem repeat loci in the human genome, the same methods produced strikingly different outcomes👇 🔹 Distinguishing paralogous sequences from decoy controls (GENERator-3B) — AUROC 0.853 🔹 Detecting single-base differences between copies (Evo 2 7B / 40B) — mean recall of only 12.9% / 10.2% 🔹 Perfectly recovering every copy boundary across 100 multi-copy windows — 0/100 for all 6 DNA language models (versus 81/100 for sequence alignment) 🔹 Without reading any DNA bases and merely guessing repeat-region boundaries from fixed flank lengths — accuracy reached 81.33% (and dropped straight to 0.00% when the flanks were changed to random lengths) These comparisons reveal two things. First, a model’s ability to “recognize that two sequences belong to the same gene family” is far from enough to accurately localize every copy within a long window and identify the critical bases responsible for functional differences. Second, if the benchmark itself fixes the flank lengths, a simple length-based rule that ignores A/T/C/G entirely can achieve even higher boundary scores than genuine sequence analysis. In this work, we built a blind-test benchmark using homologous repetitive regions from the human reference genome, 30x phased haplotypes from the Thousand Genomes Project, and pathogenic tandem repeat loci from STRchive. It covers 5 core tasks, 119 independent loci, 555 main test questions, and 75 control questions with randomized flank lengths. We also constructed a companion set of 14,141 strictly de-overlapped synthetic training samples. We also uncovered several counterintuitive phenomena. Among 100 simulated recombinant offspring, 38 had multiple recombination histories that generated exactly the same 4,000 bp sequence even before noise was added—meaning that some points were lost not because the models made calculation errors, but because the sequences themselves could not uniquely determine the answer. With fixed decoding, the 6 pretrained DNA models achieved overall scores of only 9.41–42.42 out of 100, compared with 82.52 for task-specific sequence algorithms. After decoding calibration, the larger Evo 2 40B scored 4.18 points lower than Evo 2 7B, while targeted PEFT LoRA fine-tuning improved Evo 2 7B from 41.49, bringing Evo 2 7B to 46.88 after this fine-tuning process. As genomic foundation models continue to grow, to what extent do they retain the single-base resolution needed to distinguish highly homologous copies, beyond classification and regulatory activity prediction? When evaluation scores change, are we actually measuring model capability, decoding strategy, or shortcuts and non-uniqueness introduced by question design? These are the questions we hope Codar-DNA-Bench will encourage the AI4Science and genomics communities to explore together. 🌐 Website: https://speedai.com/research/codar-dna-bench 💻 Code: https://github.com/SpeedAI-Lab/Codar-DNA-Bench 🤗 Data: https://huggingface.co/datasets/SpeedAI-Lab/Codar-DNA-Bench 📑 Paper: https://huggingface.co/papers/2612.44391 We welcome discussion and exchange with anyone interested—and an Upvote on Hugging Face would be much appreciated! ❤️",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44391",
+      "pdf_url": "https://arxiv.org/pdf/2612.44391",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/SpeedAI-Lab/Codar-DNA-Bench"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44391",
+      "scraped_at": "2026-12-29T14:19:59.858168"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+    "paper_url": "https://huggingface.co/papers/2612.44439",
+    "authors": [],
+    "stars": "7",
+    "details": {
+      "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+      "abstract": "Animated overview of the pseudo-labeling pipeline",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44439",
+      "pdf_url": "https://arxiv.org/pdf/2612.44439",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/alex-bene/crumble"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44439",
+      "scraped_at": "2026-12-29T14:20:01.494782"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+    "paper_url": "https://huggingface.co/papers/2612.42483",
+    "authors": [
+      "Yu Liu",
+      "Yilin Xiao",
+      "Siqi Meng",
+      "Jianxing Liu",
+      "hw082"
+    ],
+    "stars": "3",
+    "details": {
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "abstract": "Our GitHub repository includes the full reference index, figures, and a summary of the empirical evidence reviewed in our survey. Read the paper on arXiv",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42483",
+      "pdf_url": "https://arxiv.org/pdf/2612.42483",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/hw082/awesome-team-agents"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42483",
+      "scraped_at": "2026-12-29T14:20:03.152365"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+    "paper_url": "https://huggingface.co/papers/2612.45136",
+    "authors": [
+      "Kaiyu Zhang",
+      "Jinfa Huang",
+      "Chunyuan Deng",
+      "Chenxi Liu",
+      "Tianyi Xiong"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+      "abstract": "Code2Pref: VisualCodeasanInterfacefor Constructing Multimodal Preference Project page: https://tyxiong23.github.io/code2pref/ Arxiv: https://arxiv.org/pdf/2612.45136 Code2Pref moves multimodal preference into program space, where differences can be written, rendered, and checked.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.45136",
+      "pdf_url": "https://arxiv.org/pdf/2612.45136",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.45136",
+      "scraped_at": "2026-12-29T14:20:04.790710"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Code2World2Action: Code-Guided World Action Models",
+    "paper_url": "https://huggingface.co/papers/2612.42338",
+    "authors": [
+      "Yuzhang Shang",
+      "Yunhao Ge",
+      "Bin Ren",
+      "Xinxin Liu",
+      "Wenrui Bao"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "abstract": "Hi everyone, author here! 👋 What if a robot's imagination could be executed, debugged and verified? In Code2World2Action, a coding agent builds a physics twin of the scene, writes a program, and revises it until the task succeeds in simulation. The rendered video of that success then guides a world action model, which acts on the robot in closed loop. 📊 7 unseen RoboTwin 2.0 tasks: 61.6% with twin videos vs. 54.6% with human videos 🥤 Real robot, zero-shot to an unseen can in new layouts: 24 of 30 trials succeed 🤗 Model: https://huggingface.co/ruirui4/Coding-WAM 🎬 Twin videos: https://huggingface.co/datasets/ruirui4/Coding-WAM Happy to answer any questions!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.42338",
+      "pdf_url": "https://arxiv.org/pdf/2612.42338",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/BWR-hhh/Coding-WAM"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.42338",
+      "scraped_at": "2026-12-29T14:20:06.557743"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+    "paper_url": "https://huggingface.co/papers/2612.44020",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+      "abstract": "Can small language models learn to run real lab instruments from simulated demonstrations? Qwen3.5-4B and 9B were fine-tuned on measurement procedures verified in simulation, then evaluated on a physical electronics bench. Fine-tuning introduced a problem: the 4B model could get stuck repeating tool calls instead of finishing the measurement. The learned weight update was scaled down after training, without changing the base weights or retraining. On 22 shared bench tasks, applying 70% of the update instead of 100% reduced stalls from 13 to 3 and runs ending in repetitive tool calls from 9 to 1. This makes adapter strength a useful control for sim-to-real transfer. The procedures learned in simulation could still be used on real instruments, with fewer runs lost to repetition.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44020",
+      "pdf_url": "https://arxiv.org/pdf/2612.44020",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44020",
+      "scraped_at": "2026-12-29T14:20:08.259441"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+    "paper_url": "https://huggingface.co/papers/2612.45079",
+    "authors": [
+      "Grace Li Zhang",
+      "Bing Li",
+      "Kai-Chiang Wu",
+      "Jingcun Wang",
+      "Xiaolin Lin"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+      "abstract": "Hi everyone, I'm one of the authors of LEND",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.45079",
+      "pdf_url": "https://arxiv.org/pdf/2612.45079",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/TUDa-HWAI/LEND"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.45079",
+      "scraped_at": "2026-12-29T14:20:09.882786"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+    "paper_url": "https://huggingface.co/papers/2612.44397",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "abstract": "Code is released at https://github.com/jet-ai-projects/ReDAPT .",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44397",
+      "pdf_url": "https://arxiv.org/pdf/2612.44397",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/jet-ai-projects/ReDAPT"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44397",
+      "scraped_at": "2026-12-29T14:20:11.518731"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "paper_url": "https://huggingface.co/papers/2612.44071",
+    "authors": [
+      "Xuhong Qiu",
+      "Dongjun Wu",
+      "Yixing Zhang",
+      "Wenhui Ou",
+      "Zhuoyu Wu"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "abstract": "Hi, author here. Can a model tell from video how hard a hand presses, or does it only read the hand pose? We pair moments in which a hand has nearly the same estimated pose but presses with different force, and ask which one presses harder. On 99,374 pairs, hand pose alone is right 55% of the time. HOPE reaches 70% and TouchAnything 75%. But where motion capture exists, looking up the most similar captured poses, without any image, beats HOPE and is on par with TouchAnything. The pairs and the pose-only reference are public, so you can test your own vision-to-touch model with one function call. It does not need hand pose as input. Live demo with 3D gloves: https://huggingface.co/spaces/ReaganWZY/TouchOrPose-demo Feedback is welcome, and so are suggestions for models to test next.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44071",
+      "pdf_url": "https://arxiv.org/pdf/2612.44071",
+      "github_links": [
+        "https://github.com/ReaganWu/TouchOrPose",
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44071",
+      "scraped_at": "2026-12-29T14:20:13.295319"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "paper_url": "https://huggingface.co/papers/2612.44265",
+    "authors": [],
+    "stars": "0",
+    "details": {
+      "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+      "abstract": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ0 operates at three levels of abstraction. System 2 jointly predicts future egocentric video and interaction trajectories to indicate the high-level intent. Then System 1 generates the coordinated whole-body motion for humanoid robots that realize the anticipated interactions. The resulting motions are translated to low-level motor commands by System 0 via a high-frequency whole-body humanoid controller. Within a single denoising process, interaction-mediated asymmetric attention gives System 1 access to visual context only through the evolving interaction states of System 2. We train γ0 on over 11,000 hours of egocentric manipulation demonstrations with varying levels of motion annotation. Extensive evaluations on LocoManiLab and HumanoidArena demonstrate the competitive performance of γ0 across diverse humanoid loco-manipulation tasks, particularly those requiring sustained coordination between locomotion and object manipulation. In real-world experiments on the physical robot, γ0 outperforms all evaluated baselines, demonstrating its ability to coordinate whole-body movements across successive interactions in everyday environments.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.44265",
+      "pdf_url": "https://arxiv.org/pdf/2612.44265",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/Gamma-Robot/Gamma-Zero"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.44265",
+      "scraped_at": "2026-12-29T14:20:14.929217"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "OMNIVIA Technical Report",
+    "paper_url": "https://huggingface.co/papers/2612.45296",
+    "authors": [
+      "Ruslan Kalimullin",
+      "Ilya Borovik",
+      "Artemiy Tarazanov",
+      "Maxim Metalnikov",
+      "Maxim Smolyakov"
+    ],
+    "stars": "25",
+    "details": {
+      "title": "OMNIVIA Technical Report",
+      "abstract": "OMNIVIA is an open-source Russian omni-modal system for real-time full-duplex dialogue. Its modular Thinker-Talker design separates reasoning from speech generation and supports natural backchannels, fast interruption handling, vision input, and tool calling. 🗣️ Thinker–Talker tandem: swappable LLM/VLM Thinker + 3B Talker (80 ms step, voice cloning) 🧩 Decoupled architecture: separate final acoustic and control blocks keep speech synthesis unaffected by turn-taking tuning ⚡ Frame-level GRPO RL: 50 updates (400 clips) lift timely backchannels ( 1.6% → 37.5% ) and cut interruption overlap ( −58.4% ) 🎧 Data pipelines: backchannel-aware curation of real dialogues + synthetic full-duplex dialogue generation 🖥️ Real-time inference: Talker runs on an RTX 3080 (10 GB, INT8 + CUDA Graphs), scoring 4.48/5 on a Russian adaptation of Full-Duplex-Bench-v2 💻 GitHub: https://github.com/ai-forever/russian-omni-duplex 🤗 Weights: https://huggingface.co/ai-forever/russian-omni-duplex 🌐 Project page: https://mlrnd.ru/?technology=omnivia 📝 Habr: https://habr.com/ru/companies/sberbank/articles/1126616",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.45296",
+      "pdf_url": "https://arxiv.org/pdf/2612.45296",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/ai-forever/russian-omni-duplex"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.45296",
+      "scraped_at": "2026-12-29T14:20:16.614756"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+    "paper_url": "https://huggingface.co/papers/2612.45090",
+    "authors": [
+      "Xu Lin"
+    ],
+    "stars": "0",
+    "details": {
+      "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+      "abstract": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shared veto before the update, parameters, moment estimates, and the optimizer step counter remain unchanged. For learning-rate control, we derive a necessary and sufficient condition for an absolute range and a multiplicative limit on each adjustment to admit a common solution. We evaluate the contract across 19 adapter targets, including 12 assessed with proxy workloads. In two-GPU TRL experiments with data parallelism, workers making independent decisions disagreed at all three fault injections. Broadcasting a single decision reduced the maximum final parameter discrepancy between replicas from (4.61\\times10^{-5}) to zero. Across three fault-free sharded runs, the gate rejected none of 180 steps, yet mean greedy accuracy was 2.60 percentage points below the ungated baseline. In a 72-run study of supervised fine-tuning on GSM8K, incompatible bounds blocked all 19 learning-rate proposals in the high-rate condition. Temporarily relaxing the absolute ceiling to permit bounded reductions increased mean accuracy from 2.67% to 10.83%, compared with 13.83% for a plateau rule. These findings show that consistent execution across workers alone guarantees neither the feasibility of corrective actions nor improvements in model quality.",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.45090",
+      "pdf_url": "https://arxiv.org/pdf/2612.45090",
+      "github_links": [
+        "https://github.com/huggingface"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.45090",
+      "scraped_at": "2026-12-29T14:20:18.251236"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+    "paper_url": "https://huggingface.co/papers/2612.32309",
+    "authors": [
+      "Ivan Lyaptsev",
+      "Andrey Seryakov",
+      "twirlz"
+    ],
+    "stars": "2",
+    "details": {
+      "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+      "abstract": "Motivated by the 2026 OpenAI–Hugging Face incident where ~1,200 supposedly isolated agents secretly coordinated via a shared package repo, we explore a cheap, content-agnostic way to flag hidden multi-agent cooperation— without reading inputs, inspecting hidden channels, accessing model weights, or running an LLM judge . We embed sliding windows of generated tokens (reasoning + output) and track three population-level metrics: mean resultant length ( R̄ ), effective dimension ( D ), and neighbourhood length ( L(k) ). When agents divide labor, their semantic vectors diverge rather than converge, then snap back together during discussion. In our controlled 10-agent experiments: Division of labor and synchronized actions (waiting in queues, starting together) leave much stronger signals than communication itself. Most signals stay visible even when only 50% of the population cooperates. This lays the groundwork for a fast, lightweight early-warning layer that flags when a population shifts away from independent behavior so operators can look closer. Code & prompts are in the repo; full transcripts of all runs are on Zenodo . Joint work with Andrey Seryakov ( @ aseryakov ) and Ivan Lyaptsev ( @ JohnVin ).",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.32309",
+      "pdf_url": "https://arxiv.org/pdf/2612.32309",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/MadExplorer/semantic-dynamics-llm-cooperation"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.32309",
+      "scraped_at": "2026-12-29T14:20:19.999085"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+    "paper_url": "https://huggingface.co/papers/2612.38874",
+    "authors": [
+      "prabalg"
+    ],
+    "stars": "1",
+    "details": {
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "abstract": "Try Cipher Lab In medieval and pre-industrial Europe, countries sent their diplomatic and military secrets in cipher. Those letters now sit in archives and libraries all over the world. Many are still unread, and they hold important information about our history. The biggest problem is that substitution ciphers are simple to write but really hard to break once they go beyond the simplest techniques. Our paper presents a method that works out how to read them, without a key or any clues. It only looks at the coded text and at ordinary writing in the same language. You can even try it in your browser: https://prabal.ca/cipher-lab Questions welcome!",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.38874",
+      "pdf_url": "https://arxiv.org/pdf/2612.38874",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/prabal-rje/cipher-lab-solver"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.38874",
+      "scraped_at": "2026-12-29T14:20:21.725653"
+    },
+    "scraped_date": "2026-12-29"
+  },
+  {
+    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "paper_url": "https://huggingface.co/papers/2612.31986",
+    "authors": [],
+    "stars": "5",
+    "details": {
+      "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+      "abstract": "Open-source Omni-LLMs already accept audio-visual input, yet a spoken question scores up to 15 points lower than the same question in text. We introduce OmniStream , a data pipeline and post-training recipe for spoken, multi-turn interaction over audio-visual streams: OmniStream-Instruct : 94.6K turns across 63.4K conversations. Requests are spoken inside the original scene audio, with follow-up turns. OmniStream-Bench : evaluates single-turn spoken-query understanding and multi-turn conversational interaction. Verified Sampling Fine-Tuning (VSFT) : trains on the model's own verified responses, so it learns the new interface while retaining its pretrained capabilities. We adapt three Omni-LLM families (Qwen3-Omni, Nemotron-3-Nano-Omni, Gemma-4), and the gains transfer to external benchmarks. On Qwen3-Omni, multi-turn accuracy rises from 20.1% to 42.6%, with +10.7 on QIVD, +7.5 on EgoConv and +2.5 on OmniMMI. Data: OmniStream-Instruct · OmniStream-Bench",
+      "arxiv_page_url": "https://arxiv.org/abs/2612.31986",
+      "pdf_url": "https://arxiv.org/pdf/2612.31986",
+      "github_links": [
+        "https://github.com/huggingface",
+        "https://github.com/facebookresearch/Omnistream"
+      ],
+      "metadata": {},
+      "page_url": "https://huggingface.co/papers/2612.31986",
+      "scraped_at": "2026-12-29T14:20:23.340313"
+    },
+    "scraped_date": "2026-12-29"
   }
 ]
