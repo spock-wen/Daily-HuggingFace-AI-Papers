@@ -7,8 +7,8 @@
 > **Never miss groundbreaking AI research again!** Get daily updates on the hottest papers from HuggingFace, automatically curated and archived. Perfect for researchers, ML engineers, and AI enthusiasts. 🔥
 
 [![Update Daily](https://img.shields.io/badge/Update-Daily-brightgreen?style=for-the-badge&logo=github-actions)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/actions)
-[![Papers Today](https://img.shields.io/badge/Papers%20Today-13-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
-[![Total Papers](https://img.shields.io/badge/Total%20Papers-11803+-orange?style=for-the-badge&logo=academia)](data/)
+[![Papers Today](https://img.shields.io/badge/Papers%20Today-21-blue?style=for-the-badge&logo=arxiv)](data/latest.json)
+[![Total Papers](https://img.shields.io/badge/Total%20Papers-11824+-orange?style=for-the-badge&logo=academia)](data/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/AtharvaDomale/Daily-HuggingFace-AI-Papers?style=social)](https://github.com/AtharvaDomale/Daily-HuggingFace-AI-Papers/stargazers)
 
@@ -103,14 +103,14 @@ getTodaysPapers();
 
 <table>
 <tr>
-<td align="center"><b>📄 Today</b><br/><font size="5">13</font><br/>papers</td>
-<td align="center"><b>📅 This Week</b><br/><font size="5">13</font><br/>papers</td>
-<td align="center"><b>📆 This Month</b><br/><font size="5">13</font><br/>papers</td>
-<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">11803+</font><br/>papers</td>
+<td align="center"><b>📄 Today</b><br/><font size="5">21</font><br/>papers</td>
+<td align="center"><b>📅 This Week</b><br/><font size="5">34</font><br/>papers</td>
+<td align="center"><b>📆 This Month</b><br/><font size="5">34</font><br/>papers</td>
+<td align="center"><b>🗄️ Total Archive</b><br/><font size="5">11824+</font><br/>papers</td>
 </tr>
 </table>
 
-**Last Updated:** January 01, 2027
+**Last Updated:** January 02, 2027
 
 ---
 
@@ -119,7 +119,33 @@ getTodaysPapers();
 > Latest AI research papers from HuggingFace Papers, updated daily
 
 <details>
-<summary><b>1. DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</b> ⭐ 0</summary>
+<summary><b>1. MetaEnv: Learning to Build an Agent-Native World</b> ⭐ 1</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.39189) • [📄 arXiv](https://arxiv.org/abs/2612.39189) • [📥 PDF](https://arxiv.org/pdf/2612.39189)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/Violet24K/MetaEnv)
+
+> Happy New Year! 🎉 2027 is the year the world goes agent-native. So far, agents have had to adapt to a world built for humans. But life doesn't just adapt to its world, it builds one. With MetaEnv, AI agents learn to do the same, turning human-orie...
+
+</details>
+
+<details>
+<summary><b>2. ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.48539) • [📄 arXiv](https://arxiv.org/abs/2612.48539) • [📥 PDF](https://arxiv.org/pdf/2612.48539)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Watch the red toy behind the sofa. At 0:06, the coding agent approximates it with simple shapes. At 0:15, compare the reconstructed toy with the original photo. What if the agent didn’t have to code every object from scratch? With ReconViaGen-Agen...
+
+</details>
+
+<details>
+<summary><b>3. DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models</b> ⭐ 4</summary>
 
 <br/>
 
@@ -132,7 +158,22 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>2. webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</b> ⭐ 16</summary>
+<summary><b>4. ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Zheyuan Yang, yilunzhao, SlowGuess
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.49973) • [📄 arXiv](https://arxiv.org/abs/2612.49973) • [📥 PDF](https://arxiv.org/pdf/2612.49973)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/SlowGuess/Abforge)
+
+> Author here. ABForge trains an 8B model to design ablation studies: deciding what to test, and how to test it with a comparison that changes only the target factor. The training data is built from 80,327 papers. We complete each ablation's missing...
+
+</details>
+
+<details>
+<summary><b>5. webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?</b> ⭐ 21</summary>
 
 <br/>
 
@@ -145,7 +186,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>3. Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</b> ⭐ 0</summary>
+<summary><b>6. Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies</b> ⭐ 0</summary>
 
 <br/>
 
@@ -160,7 +201,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>4. Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation</b> ⭐ 10</summary>
+<summary><b>7. Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation</b> ⭐ 10</summary>
 
 <br/>
 
@@ -170,12 +211,12 @@ getTodaysPapers();
 
 **💻 Code:** [⭐ Code](https://github.com/Zanue/Dropout-Forcing) • [⭐ Code](https://github.com/huggingface)
 
-> No abstract available.
+> This is an automated message from the Librarian Bot . I found the following papers similar to this paper. The following papers were recommended by the Semantic Scholar API ARMem: Autoregressive Latent Memory for Streaming Video Generation (2026) H...
 
 </details>
 
 <details>
-<summary><b>5. Compiling Omni-Modality via Unified Programmatic Representation</b> ⭐ 1</summary>
+<summary><b>8. Compiling Omni-Modality via Unified Programmatic Representation</b> ⭐ 3</summary>
 
 <br/>
 
@@ -188,22 +229,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>6. In Search of Lost Consistency in Dataset Distillation</b> ⭐ 2</summary>
-
-<br/>
-
-**👥 Authors:** Yilin Xia, Kaijie Zhu, Weichen Zhou, Haoyang Liu, Dingcheng Duan
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.43762) • [📄 arXiv](https://arxiv.org/abs/2612.43762) • [📥 PDF](https://arxiv.org/pdf/2612.43762)
-
-**💻 Code:** [⭐ Code](https://github.com/Namelessness5/datadistillbed) • [⭐ Code](https://github.com/huggingface)
-
-> Can you trust a tiny synthetic dataset to pick your hyperparameters? What about your model architecture? In our ICLR 2027 paper, we introduce DataDistillBed and train over 270,000 networks to find out. Distilled data preserve hyperparameter rankin...
-
-</details>
-
-<details>
-<summary><b>7. It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</b> ⭐ 0</summary>
+<summary><b>9. It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers</b> ⭐ 0</summary>
 
 <br/>
 
@@ -218,7 +244,7 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>8. HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models</b> ⭐ 0</summary>
+<summary><b>10. HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models</b> ⭐ 0</summary>
 
 <br/>
 
@@ -231,7 +257,78 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>9. The Return of Classical Operators: Medical Image Segmentation in the LLM Era</b> ⭐ 0</summary>
+<summary><b>11. In Search of Lost Consistency in Dataset Distillation</b> ⭐ 3</summary>
+
+<br/>
+
+**👥 Authors:** Yilin Xia, Kaijie Zhu, Weichen Zhou, Haoyang Liu, Dingcheng Duan
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.43762) • [📄 arXiv](https://arxiv.org/abs/2612.43762) • [📥 PDF](https://arxiv.org/pdf/2612.43762)
+
+**💻 Code:** [⭐ Code](https://github.com/Namelessness5/datadistillbed) • [⭐ Code](https://github.com/huggingface)
+
+> Can you trust a tiny synthetic dataset to pick your hyperparameters? What about your model architecture? In our ICLR 2027 paper, we introduce DataDistillBed and train over 270,000 networks to find out. Distilled data preserve hyperparameter rankin...
+
+</details>
+
+<details>
+<summary><b>12. CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</b> ⭐ 1</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.47348) • [📄 arXiv](https://arxiv.org/abs/2612.47348) • [📥 PDF](https://arxiv.org/pdf/2612.47348)
+
+**💻 Code:** [⭐ Code](https://github.com/chenyuen0103/causalmix-benchmark) • [⭐ Code](https://github.com/huggingface)
+
+> Can LLMs combine prior knowledge with numerical evidence to outperform classical causal discovery algorithms? And when the two disagree, do LLMs follow the data? We benchmarked seven LLMs and four data-only methods across 31 causal graphs, ranging...
+
+</details>
+
+<details>
+<summary><b>13. Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2609.37656) • [📄 arXiv](https://arxiv.org/abs/2609.37656) • [📥 PDF](https://arxiv.org/pdf/2609.37656)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> Step-by-step reasoning makes vision-language models more capable, yet the generated rationale alone doesn't reveal which image regions and prompt words the model actually relied on. To bridge this gap, we introduce VTRACE, a multimodal token-attri...
+
+</details>
+
+<details>
+<summary><b>14. ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks</b> ⭐ 1</summary>
+
+<br/>
+
+**👥 Authors:** Mehmet Kemal Güllü, Skyress1
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.51060) • [📄 arXiv](https://arxiv.org/abs/2612.51060) • [📥 PDF](https://arxiv.org/pdf/2612.51060)
+
+**💻 Code:** [⭐ Code](https://github.com/Skyress1/ARM-FAT) • [⭐ Code](https://github.com/huggingface)
+
+> We introduce ARM-FAT, a novel federated adversarial training method designed to enhance the robustness of federated learning systems against adversarial attacks. We evaluate ARM-FAT across four datasets, multiple model architectures, aggregation a...
+
+</details>
+
+<details>
+<summary><b>15. Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</b> ⭐ 0</summary>
+
+<br/>
+
+**👥 Authors:** Dejan Čugalj
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.49429) • [📄 arXiv](https://arxiv.org/abs/2612.49429) • [📥 PDF](https://arxiv.org/pdf/2612.49429)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> 2,150.7 hours of Serbian parliamentary speech (2013-2022) in 457,865 pieces, with the start and end time of every word and every letter. The set covers 419 sitting days that are not in ParlaSpeech-RS and keeps its columns, so the two can be used t...
+
+</details>
+
+<details>
+<summary><b>16. The Return of Classical Operators: Medical Image Segmentation in the LLM Era</b> ⭐ 0</summary>
 
 <br/>
 
@@ -246,33 +343,63 @@ getTodaysPapers();
 </details>
 
 <details>
-<summary><b>10. CausalMix: Benchmarking Hybrid Causal Discovery with Language Models</b> ⭐ 0</summary>
+<summary><b>17. Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations</b> ⭐ 0</summary>
 
 <br/>
 
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.47348) • [📄 arXiv](https://arxiv.org/abs/2612.47348) • [📥 PDF](https://arxiv.org/pdf/2612.47348)
+**👥 Authors:** goldlen
 
-**💻 Code:** [⭐ Code](https://github.com/chenyuen0103/causalmix-benchmark) • [⭐ Code](https://github.com/huggingface)
-
-> Can LLMs combine prior knowledge with numerical evidence to outperform classical causal discovery algorithms? And when the two disagree, do LLMs follow the data? We benchmarked seven LLMs and four data-only methods across 31 causal graphs, ranging...
-
-</details>
-
-<details>
-<summary><b>11. Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning</b> ⭐ 0</summary>
-
-<br/>
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2609.37656) • [📄 arXiv](https://arxiv.org/abs/2609.37656) • [📥 PDF](https://arxiv.org/pdf/2609.37656)
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.36489) • [📄 arXiv](https://arxiv.org/abs/2612.36489) • [📥 PDF](https://arxiv.org/pdf/2612.36489)
 
 **💻 Code:** [⭐ Code](https://github.com/huggingface)
 
-> Step-by-step reasoning makes vision-language models more capable, yet the generated rationale alone doesn't reveal which image regions and prompt words the model actually relied on. To bridge this gap, we introduce VTRACE, a multimodal token-attri...
+> Was your robot demonstration truly successful, or just lucky? A robot may successfully complete a manipulation task, yet fail when the object becomes slightly heavier or the contact surface becomes more slippery. I introduce a policy-free physical...
 
 </details>
 
 <details>
-<summary><b>12. PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning</b> ⭐ 0</summary>
+<summary><b>18. MatDuet: Agentic Procedural Material Extraction from Generative Video Models</b> ⭐ 141</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.49288) • [📄 arXiv](https://arxiv.org/abs/2612.49288) • [📥 PDF](https://arxiv.org/pdf/2612.49288)
+
+**💻 Code:** [⭐ Code](https://github.com/iamNCJ/MatDuet) • [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/iamNCJ/diff-bpy)
+
+> 🎻 MatDuet (ICLR 2027): one photo or one sentence in → an editable procedural Blender material out! 🎨✨ 🎥 A video model acts as a virtual gonioreflectometer , showing the surface under moving lights and cameras 🧠 A coding agent writes the shader gra...
+
+</details>
+
+<details>
+<summary><b>19. ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting</b> ⭐ 2</summary>
+
+<br/>
+
+**👥 Authors:** Yun Zhang, Qiudan Zhang, Lingzhuo Liu, Xu Wang, CCSunrain
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.41929) • [📄 arXiv](https://arxiv.org/abs/2612.41929?utm_source=chatgpt.com) • [📥 PDF](https://arxiv.org/pdf/2612.41929)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface) • [⭐ Code](https://github.com/CCSunrain/ACGaussian)
+
+> We are excited to share ACGaussian, accepted at AAAI 2027! ACGaussian is a post-hoc codec for semantic 3D Gaussian Splatting that exploits 3D regional sharing to compress high-dimensional semantic features without modifying the original Gaussian g...
+
+</details>
+
+<details>
+<summary><b>20. Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs</b> ⭐ 0</summary>
+
+<br/>
+
+**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.48018) • [📄 arXiv](https://arxiv.org/abs/2612.48018) • [📥 PDF](https://arxiv.org/pdf/2612.48018)
+
+**💻 Code:** [⭐ Code](https://github.com/huggingface)
+
+> RII
+
+</details>
+
+<details>
+<summary><b>21. PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning</b> ⭐ 0</summary>
 
 <br/>
 
@@ -284,21 +411,6 @@ getTodaysPapers();
 
 </details>
 
-<details>
-<summary><b>13. Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter</b> ⭐ 0</summary>
-
-<br/>
-
-**👥 Authors:** Dejan Čugalj
-
-**🔗 Links:** [🤗 HuggingFace](https://huggingface.co/papers/2612.49429) • [📄 arXiv](https://arxiv.org/abs/2612.49429) • [📥 PDF](https://arxiv.org/pdf/2612.49429)
-
-**💻 Code:** [⭐ Code](https://github.com/huggingface)
-
-> 2,150.7 hours of Serbian parliamentary speech (2013-2022) in 457,865 pieces, with the start and end time of every word and every letter. The set covers 419 sitting days that are not in ParlaSpeech-RS and keeps its columns, so the two can be used t...
-
-</details>
-
 ---
 
 ## 📅 Historical Archives
@@ -307,28 +419,28 @@ getTodaysPapers();
 
 | Type | Link | Papers |
 |------|------|--------|
-| 🕐 Latest | [`latest.json`](data/latest.json) | 13 |
-| 📅 Today | [`2027-01-01.json`](data/daily/2027-01-01.json) | 13 |
-| 📆 This Week | [`2027-W00.json`](data/weekly/2027-W00.json) | 13 |
-| 🗓️ This Month | [`2027-01.json`](data/monthly/2027-01.json) | 13 |
+| 🕐 Latest | [`latest.json`](data/latest.json) | 21 |
+| 📅 Today | [`2027-01-02.json`](data/daily/2027-01-02.json) | 21 |
+| 📆 This Week | [`2027-W00.json`](data/weekly/2027-W00.json) | 34 |
+| 🗓️ This Month | [`2027-01.json`](data/monthly/2027-01.json) | 34 |
 
 ### 📜 Recent Days
 
 | Date | Papers | Link |
 |------|--------|------|
-| 📌 2027-01-01 | 13 | [View JSON](data/daily/2027-01-01.json) |
+| 📌 2027-01-02 | 21 | [View JSON](data/daily/2027-01-02.json) |
+| 📄 2027-01-01 | 13 | [View JSON](data/daily/2027-01-01.json) |
 | 📄 2026-12-31 | 44 | [View JSON](data/daily/2026-12-31.json) |
 | 📄 2026-12-30 | 33 | [View JSON](data/daily/2026-12-30.json) |
 | 📄 2026-12-29 | 25 | [View JSON](data/daily/2026-12-29.json) |
 | 📄 2026-12-28 | 17 | [View JSON](data/daily/2026-12-28.json) |
 | 📄 2026-12-27 | 42 | [View JSON](data/daily/2026-12-27.json) |
-| 📄 2026-12-26 | 42 | [View JSON](data/daily/2026-12-26.json) |
 
 ### 📚 Weekly Archives
 
 | Week | Papers | Link |
 |------|--------|------|
-| 📅 2027-W00 | 13 | [View JSON](data/weekly/2027-W00.json) |
+| 📅 2027-W00 | 34 | [View JSON](data/weekly/2027-W00.json) |
 | 📅 2026-W52 | 119 | [View JSON](data/weekly/2026-W52.json) |
 | 📅 2026-W51 | 270 | [View JSON](data/weekly/2026-W51.json) |
 | 📅 2026-W50 | 317 | [View JSON](data/weekly/2026-W50.json) |
@@ -337,7 +449,7 @@ getTodaysPapers();
 
 | Month | Papers | Link |
 |------|--------|------|
-| 🗓️ 2027-01 | 13 | [View JSON](data/monthly/2027-01.json) |
+| 🗓️ 2027-01 | 34 | [View JSON](data/monthly/2027-01.json) |
 | 🗓️ 2026-12 | 1398 | [View JSON](data/monthly/2026-12.json) |
 | 🗓️ 2026-11 | 1039 | [View JSON](data/monthly/2026-11.json) |
 | 🗓️ 2026-10 | 1640 | [View JSON](data/monthly/2026-10.json) |
